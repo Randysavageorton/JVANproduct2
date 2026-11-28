@@ -1,0 +1,1273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capping Machine Guide: Closure, Torque, Speed | Jvan Pack</title>
+<meta name="description" content="Choose a capping machine by cap type, torque and speed. Compare bottle capper options for screw, pump, trigger and lug caps. Send us your samples.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+--navy:#16305C; --navy-deep:#0E1F3D; --navy-line:#2A4778;
+--orange:#EC5F1A; --steel:#F4F6F9; --steel-2:#E2E7ED;
+--slate:#58637A; --ink:#111621;
+--sans:"IBM Plex Sans",system-ui,sans-serif;
+--cond:"IBM Plex Sans Condensed","IBM Plex Sans",system-ui,sans-serif;
+--mono:"IBM Plex Mono",ui-monospace,monospace;
+--pad:clamp(20px,5vw,68px); --max:1300px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:#fff;font-size:16px;line-height:1.62;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--cond);font-weight:600;line-height:1.1;margin:0;letter-spacing:-.012em}
+h1{font-size:clamp(38px,5.3vw,64px);letter-spacing:-.026em}
+h2{font-size:clamp(27px,3.1vw,40px)}
+h3{font-size:clamp(18px,1.45vw,21px)}
+p{margin:0 0 1em}
+canvas{display:block;width:100%}
+.wrap{max-width:var(--max);margin:0 auto;padding-inline:var(--pad)}
+.sec{padding-block:clamp(54px,6.6vw,100px)}
+.lede{font-size:clamp(16px,1.2vw,18px);color:var(--slate);max-width:64ch}
+.rule{height:3px;width:50px;background:var(--orange);margin-bottom:20px}
+.head{max-width:68ch;margin-bottom:clamp(28px,3.2vw,46px)}
+.head h2{margin-bottom:13px}
+.head p:last-child{margin-bottom:0}
+.btn{display:inline-block;font-family:var(--cond);font-weight:600;font-size:15px;padding:12px 22px;text-decoration:none;border:1.5px solid transparent;border-radius:2px;cursor:pointer}
+.btn-p{background:var(--orange);color:#fff}
+.btn-p:hover{background:#d5510f}
+.btn-o{border-color:var(--navy);color:var(--navy)}
+.btn-o:hover{background:var(--navy);color:#fff}
+.btn-l{border-color:rgba(255,255,255,.45);color:#fff}
+.btn-l:hover{background:#fff;color:var(--navy)}
+.link{font-family:var(--cond);font-weight:600;color:var(--navy);text-decoration:none;border-bottom:2px solid var(--orange);padding-bottom:2px;font-size:15px}
+.link:hover{color:var(--orange)}
+.links{display:flex;flex-wrap:wrap;gap:16px 30px;margin-top:26px}
+
+/* header and footer: same as the reference page */
+.util{background:var(--navy-deep);color:#A9BBD8;font-size:13px}
+.util .wrap{display:flex;gap:20px;align-items:center;min-height:38px;flex-wrap:wrap}
+.util a{text-decoration:none}.util a:hover{color:#fff}
+.util .sp{margin-left:auto;display:flex;gap:18px;flex-wrap:wrap}
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--steel-2)}
+.nav{display:flex;align-items:center;gap:32px;min-height:74px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;flex:none}
+.mark{width:31px;height:31px;background:var(--orange);clip-path:polygon(50% 0,100% 30%,82% 100%,18% 100%,0 30%)}
+.logo b{font-family:var(--cond);font-size:22px;color:var(--navy);letter-spacing:-.02em}
+nav.main{display:flex;gap:25px;font-size:15px;font-weight:500}
+nav.main a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+nav.main a:hover{border-color:var(--orange)}
+nav.main .m-cta{display:none}
+.nav-cta{margin-left:auto;flex:none}
+.burger{display:none;margin-left:auto;background:none;border:1px solid var(--steel-2);border-radius:2px;padding:9px 11px;cursor:pointer}
+.burger span{display:block;width:19px;height:2px;background:var(--navy);margin:4px 0}
+footer{background:var(--navy-deep);color:#A9BBD8;font-size:14px;padding-block:clamp(42px,5vw,62px) 0;border-top:1px solid var(--navy-line)}
+.fgrid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:32px}
+footer h4{font-family:var(--cond);color:#fff;font-size:15px;margin-bottom:13px}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:7px}
+footer a{text-decoration:none}footer a:hover{color:#fff}
+.fbot{border-top:1px solid var(--navy-line);margin-top:38px;padding:19px 0;display:flex;gap:18px;flex-wrap:wrap;font-size:13px}
+.fbot .sp{margin-left:auto;display:flex;gap:17px;flex-wrap:wrap}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.crumb{font-size:13px;color:#9FB5D6;padding-top:20px}
+.hero-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(28px,4vw,58px);align-items:center;padding-block:clamp(30px,4.4vw,66px)}
+.hero h1{color:#fff}
+.hero .lede{color:#E3ECF9;margin-top:19px;font-size:clamp(16px,1.3vw,19px)}
+.hero .body{color:#B6C7E0;max-width:60ch}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.05em;color:#8DA3C8;margin-bottom:19px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:29px}
+.player{border:1px solid var(--navy-line);background:var(--navy-deep);box-shadow:0 30px 60px -30px rgba(0,0,0,.55)}
+.player-top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 14px;border-bottom:1px solid var(--navy-line);font-family:var(--mono);font-size:11px;color:#8DA3C8}
+.player-top i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--orange);margin-right:8px;animation:blink 1.6s infinite}
+.paused .player-top i{animation-play-state:paused}
+@keyframes blink{50%{opacity:.25}}
+.player-bar{display:flex;align-items:center;gap:12px;padding:10px 14px;border-top:1px solid var(--navy-line)}
+.pbtn{flex:none;width:34px;height:34px;border-radius:50%;border:1.5px solid rgba(255,255,255,.45);background:none;color:#fff;cursor:pointer;display:grid;place-items:center;padding:0}
+.pbtn:hover{border-color:var(--orange);color:var(--orange)}
+.pbtn svg{width:13px;height:13px;fill:currentColor}
+.pbtn .i-play{display:none}.pbtn[data-state=paused] .i-play{display:block}.pbtn[data-state=paused] .i-pause{display:none}
+.track{flex:1;height:3px;background:rgba(255,255,255,.18);position:relative}
+.track span{position:absolute;inset:0 auto 0 0;background:var(--orange);width:0}
+.chapters{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--navy-line)}
+.chapters button{background:none;border:0;border-right:1px solid var(--navy-line);border-top:2px solid transparent;color:#9FB5D6;font-family:var(--cond);font-weight:600;font-size:14px;padding:11px 6px;cursor:pointer}
+.chapters button:last-child{border-right:0}
+.chapters button:hover{color:#fff}
+.chapters button[aria-pressed=true]{color:#fff;border-top-color:var(--orange);background:rgba(255,255,255,.05)}
+.strip{border-top:1px solid var(--navy-line);background:var(--navy-deep);color:#fff}
+.strip dl{display:grid;grid-template-columns:repeat(5,1fr);margin-block:0}
+.strip dl div{padding:21px 22px 23px;border-left:1px solid var(--navy-line)}
+.strip dl div:first-child{border-left:0;padding-left:0}
+.strip dt{font-family:var(--mono);font-size:11px;letter-spacing:.07em;color:#7F96BD;margin-bottom:6px}
+.strip dd{margin:0;font-family:var(--cond);font-size:clamp(18px,1.7vw,23px);font-weight:600;line-height:1.2}
+.strip-foot{border-top:1px solid var(--navy-line);padding-block:15px;display:flex;gap:12px 30px;flex-wrap:wrap;align-items:center;font-size:14px;color:#A9BBD8}
+.strip-foot p{margin:0 auto 0 0}
+.strip .link,.proc .link,.final .link{color:#fff}
+
+/* product behaviour */
+.beh{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--steel-2);border:1px solid var(--steel-2)}
+.card,.ind{background:#fff}
+.sub{margin-top:clamp(38px,4vw,58px)}
+.sub>h3{font-size:clamp(21px,1.9vw,27px);margin-bottom:10px}
+.sub>p{max-width:68ch;color:var(--slate)}
+.routes{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--steel-2);border-bottom:1px solid var(--steel-2);list-style:none;padding:0;margin:22px 0 0}
+.routes li{padding:22px 22px;border-right:1px solid var(--steel-2);font-size:14.5px;color:var(--slate)}
+.routes li:first-child{padding-left:0}.routes li:last-child{border-right:0}
+.routes strong{display:block;font-family:var(--cond);font-size:17.5px;color:var(--ink);margin-bottom:7px}
+.warn{margin-top:clamp(34px,4vw,50px);background:var(--steel);border-left:4px solid var(--orange);padding:clamp(22px,3vw,36px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,3vw,48px)}
+.warn h3{font-size:clamp(21px,1.9vw,27px);margin-bottom:12px}
+.warn ul{list-style:none;margin:6px 0 0;padding:0;background:#fff;border:1px solid var(--steel-2)}
+.warn li{padding:11px 16px 11px 42px;border-bottom:1px solid var(--steel-2);position:relative;font-size:14.5px}
+.warn li:last-child{border-bottom:0}
+.warn li::before{content:"";position:absolute;left:16px;top:17px;width:11px;height:6px;border-left:2px solid var(--orange);border-bottom:2px solid var(--orange);transform:rotate(-45deg)}
+.warn p:last-child{margin-bottom:0}
+
+/* methods */
+.tint{background:var(--steel)}
+.methods{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.methods .card{border:1px solid var(--steel-2)}
+.methods .card:hover{border-color:var(--navy)}
+.split3{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--steel-2);border:1px solid var(--steel-2);list-style:none;padding:0;margin:16px 0 22px}
+.split3 li{background:#fff;padding:18px 20px;font-size:14.5px;color:var(--slate)}
+.split3 strong{display:block;font-family:var(--cond);font-size:17.5px;color:var(--navy);margin-bottom:4px}
+.tw{overflow-x:auto;background:#fff}
+table.data{width:100%;border-collapse:collapse;font-size:14.5px}
+table.data th,table.data td{text-align:left;padding:11px 13px;border-bottom:1px solid var(--steel-2);vertical-align:top}
+table.data th{font-family:var(--mono);font-size:10.5px;letter-spacing:.05em;color:var(--slate);font-weight:400;border-bottom:1.5px solid var(--navy)}
+table.data td:first-child{font-family:var(--cond);font-weight:600;color:var(--navy);font-size:15.5px}
+.after{margin-top:18px;max-width:72ch;color:var(--slate)}
+
+/* machine types */
+.types{display:grid;gap:26px}
+.type{display:grid;grid-template-columns:.95fr 1.05fr;border:1px solid var(--steel-2);background:#fff}
+.type .vis{background:#EEF2F7;border-right:1px solid var(--steel-2);display:flex;align-items:center}
+.type:nth-child(even) .vis{order:2;border-right:0;border-left:1px solid var(--steel-2)}
+.type .body{padding:clamp(22px,2.8vw,38px)}
+.type h3{font-size:clamp(22px,2vw,29px);margin-bottom:10px}
+.type p{color:var(--slate);font-size:15px}
+.type ul{list-style:none;margin:0 0 16px;padding:0;border-top:1px solid var(--steel-2)}
+.type li{padding:9px 0;border-bottom:1px solid var(--steel-2);font-size:14.5px}
+.type li strong{font-family:var(--cond);color:var(--navy);font-size:15.5px}
+.type .tw{margin-bottom:16px}
+.type .links{margin-top:6px}
+.type .links+p{margin-top:22px}
+
+/* automation */
+.stations{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border:1px solid var(--steel-2)}
+.stn{border-right:1px solid var(--steel-2);position:relative}
+.stn:last-child{border-right:0}
+.stn::after{content:"";position:absolute;right:-7px;top:46%;width:12px;height:12px;border-top:2px solid var(--orange);border-right:2px solid var(--orange);transform:translateY(-50%) rotate(45deg);background:#fff;z-index:2}
+.stn:last-child::after{display:none}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,3.5vw,52px);align-items:center;margin-top:clamp(40px,4.5vw,64px)}
+.duo>div>h3{font-size:clamp(21px,1.9vw,27px);margin-bottom:10px}
+.duo p{color:var(--slate)}
+.frame{background:#fff;border:1px solid var(--steel-2)}
+.duo.flip>.frame{order:-1}
+
+/* industries */
+.inds{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--steel-2);border:1px solid var(--steel-2)}
+.pharma{margin-top:clamp(34px,4vw,50px);max-width:78ch}
+.pharma h3{font-size:clamp(21px,1.9vw,27px);margin-bottom:10px}
+.pharma p{color:var(--slate)}
+
+/* complete line */
+.film{border:1px solid var(--navy-line);background:var(--navy-deep);margin-bottom:26px;overflow-x:auto}
+.film canvas{min-width:680px}
+
+/* process */
+.proc{background:var(--navy);color:#fff}
+.proc h2,.proc h3{color:#fff}
+.proc .lede,.proc .head p{color:#C6D4E9}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);margin:42px 0 26px;border-top:1px solid var(--navy-line);list-style:none;padding:0;counter-reset:s}
+.step{padding:27px 20px 14px;border-right:1px solid var(--navy-line);position:relative;counter-increment:s;font-size:13.5px;color:#B6C7E0;line-height:1.55;transition:background .35s}
+.step:first-child{padding-left:14px}.step:last-child{border-right:0}
+.step::before{content:counter(s,decimal-leading-zero);display:block;font-family:var(--mono);font-size:12px;color:var(--orange);margin-bottom:13px;letter-spacing:.08em}
+.step::after{content:"";position:absolute;left:0;top:-2px;height:3px;width:100%;background:var(--orange);transform:scaleX(0);transform-origin:left}
+.step.on{background:rgba(255,255,255,.06)}
+.step.on::after{transform:scaleX(1);transition:transform 2.6s linear}
+.step strong{display:block;font-family:var(--cond);font-size:17.5px;color:#fff;margin-bottom:9px;line-height:1.2}
+.proc>.wrap>p{color:#C6D4E9;max-width:78ch}
+.proc .sub>h3{margin-bottom:16px}
+.proc .tw{background:var(--navy-deep);border:1px solid var(--navy-line)}
+.proc table.data th{color:#8DA3C8;border-bottom-color:var(--orange)}
+.proc table.data td{border-bottom-color:var(--navy-line);color:#C6D4E9}
+.proc table.data td:first-child{color:#fff}
+.proc .after{color:#C6D4E9}
+
+/* projects */
+.projs{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.proj{border:1px solid var(--steel-2);background:#fff;display:flex;flex-direction:column}
+.proj:hover{border-color:var(--navy)}
+.proj canvas{background:#EEF2F7;border-bottom:1px solid var(--steel-2)}
+.proj .body{padding:23px 23px 24px;flex:1;display:flex;flex-direction:column}
+.proj h3{margin-bottom:10px;font-size:19.5px}
+.proj p{font-size:14.5px;color:var(--slate);flex:1}
+.proj .links{margin-top:4px}
+.proj:last-child:nth-child(odd){grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}
+.proj:last-child:nth-child(odd) canvas{border-bottom:0;border-right:1px solid var(--steel-2)}
+.proj:last-child:nth-child(odd) .body{justify-content:center}
+.proj:last-child:nth-child(odd) p{flex:0}
+
+/* faq, contact, final */
+.faq{max-width:880px}
+details{border-bottom:1px solid var(--steel-2);background:transparent}
+summary{cursor:pointer;list-style:none;padding:19px 40px 19px 0;position:relative}
+summary h3{font-size:17.5px;display:inline;line-height:1.35}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:6px;top:26px;width:9px;height:9px;border-right:2px solid var(--orange);border-bottom:2px solid var(--orange);transform:rotate(45deg);transition:transform .2s}
+details[open] summary::after{transform:rotate(-135deg)}
+details p{color:var(--slate);font-size:15px;padding-right:40px;margin:0 0 19px}
+.company{font-family:var(--cond);font-size:20px;color:var(--navy);margin-bottom:22px}
+.final{background:var(--navy-deep);color:#fff}
+.final h2,.final h3{color:#fff}
+.final .lede{color:#C6D4E9}
+.final-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,4vw,58px);align-items:start}
+.final .tw{background:var(--navy);border:1px solid var(--navy-line)}
+.final table.data th{color:#8DA3C8;border-bottom-color:var(--orange)}
+.final table.data td{border-bottom-color:var(--navy-line);color:#C6D4E9}
+.final table.data td:first-child{color:#fff}
+.next{margin-top:clamp(34px,4vw,50px)}
+.next ol{display:grid;grid-template-columns:repeat(3,1fr);list-style:none;padding:0;margin:20px 0 0;border-top:1px solid var(--navy-line);counter-reset:n}
+.next li{counter-increment:n;padding:22px 22px 6px;border-right:1px solid var(--navy-line);color:#B6C7E0;font-size:14.5px}
+.next li:first-child{padding-left:0}.next li:last-child{border-right:0}
+.next li::before{content:counter(n,decimal-leading-zero);display:block;font-family:var(--mono);font-size:12px;color:var(--orange);margin-bottom:10px}
+.next strong{display:block;font-family:var(--cond);font-size:17.5px;color:#fff;margin-bottom:6px}
+.micro{font-size:13.5px;color:#8DA3C8;margin:15px 0 0}
+
+.motion-toggle{position:fixed;right:16px;bottom:16px;z-index:60;font-family:var(--cond);font-weight:600;font-size:13.5px;background:var(--navy-deep);color:#fff;border:1.5px solid var(--navy-line);border-radius:30px;padding:9px 16px;cursor:pointer;box-shadow:0 8px 20px -8px rgba(0,0,0,.45)}
+.motion-toggle:hover{border-color:var(--orange)}
+
+@media(max-width:1080px){
+.beh{grid-template-columns:repeat(2,1fr)}
+.methods{grid-template-columns:repeat(2,1fr)}
+.routes{grid-template-columns:repeat(2,1fr)}
+.routes li{border-bottom:1px solid var(--steel-2)}
+.stations{grid-template-columns:repeat(2,1fr)}
+.stn{border-bottom:1px solid var(--steel-2)}.stn::after{display:none}
+.steps{grid-template-columns:repeat(2,1fr)}
+.step{border-bottom:1px solid var(--navy-line)}
+.inds{grid-template-columns:1fr}
+}
+@media(max-width:900px){
+nav.main,.nav-cta{display:none}
+.burger{display:block}
+header.open nav.main{display:flex;flex-direction:column;gap:0;position:absolute;left:0;right:0;top:100%;background:#fff;padding:6px var(--pad) 18px;border-bottom:1px solid var(--steel-2);box-shadow:0 20px 30px -20px rgba(0,0,0,.35)}
+header.open nav.main a{padding:11px 0}
+header.open nav.main .m-cta{display:block;text-align:center;margin-top:10px;padding:12px 22px;border:0;color:#fff}
+.hero-grid,.final-grid,.duo,.warn,.type,.fgrid,.projs{grid-template-columns:1fr}
+.duo.flip>.frame{order:0}
+.type .vis,.type:nth-child(even) .vis{order:0;border:0;border-bottom:1px solid var(--steel-2)}
+.type .vis canvas{max-width:560px;margin:0 auto}
+.proj:last-child:nth-child(odd){display:flex}
+.proj:last-child:nth-child(odd) canvas{border-right:0;border-bottom:1px solid var(--steel-2)}
+.strip dl{grid-template-columns:repeat(2,1fr)}
+.strip dl div{border-left:0;padding-left:0;border-top:1px solid var(--navy-line)}
+.split3,.next ol{grid-template-columns:1fr}
+.next li{border-right:0;padding-left:0;border-bottom:1px solid var(--navy-line)}
+}
+@media(max-width:640px){
+.beh,.methods,.routes,.stations,.steps{grid-template-columns:1fr}
+.routes li{padding-left:0;border-right:0}
+.step:first-child{padding-left:20px}
+table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+table.stack tr{border-bottom:1.5px solid var(--navy-line);padding:8px 0}
+table.data.stack td{border:0;padding:4px 14px}
+table.stack td::before{content:attr(data-label);display:block;font-family:var(--mono);font-size:10px;letter-spacing:.05em;opacity:.7;font-weight:400}
+.motion-toggle{right:10px;bottom:10px;font-size:12.5px;padding:7px 12px}
+.fbot{padding-bottom:62px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+/* real tables shown as animated cards */
+table.cardtable{display:block;width:100%;border-collapse:collapse}
+.cardtable thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.cardtable tbody{display:grid}
+.cardtable tr{display:flex;flex-direction:column;min-width:0}
+.cardtable td{display:block;padding:8px 20px;font-size:14.5px;line-height:1.5;border-bottom:1px solid var(--steel-2)}
+.cardtable td:last-child{border-bottom:0;padding-bottom:20px}
+.cardtable td::before{content:attr(data-label);display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.05em;color:#6B778D;margin-bottom:2px}
+.cardtable td.vcell{padding:0;border-bottom:1px solid var(--steel-2)}
+.cardtable td.vcell::before{content:none}
+.cardtable td.t{font-family:var(--cond);font-weight:600;font-size:19px;color:var(--navy);line-height:1.2;padding-top:16px}
+.cardtable td.t::before{font-weight:400}
+.methods .card{background:#fff}
+.stations .stn{background:#fff}
+.stations .stn td:not(.vcell){padding-inline:18px}
+.inds .ind{display:grid;grid-template-columns:180px 1fr;grid-template-rows:auto auto 1fr}
+.inds .ind td.vcell{grid-column:1;grid-row:1 / span 3;border-bottom:0;border-right:1px solid var(--steel-2);background:#EEF2F7;display:flex;align-items:center}
+.inds .ind td.vcell canvas{border:0}
+.inds .ind td:not(.vcell){grid-column:2;padding-inline:24px}
+.testrow{margin-top:8px;margin-bottom:6px}
+.proc .testcopy{color:#C6D4E9;font-size:clamp(16px,1.3vw,19px);max-width:52ch;margin:0}
+.testframe{border:1px solid var(--navy-line)}
+.crumb a{text-decoration:none}.crumb a:hover{color:#fff;text-decoration:underline}
+.contact tbody{grid-template-columns:repeat(3,1fr);gap:34px;margin-bottom:24px}
+.contact tr{border-top:1.5px solid var(--navy);padding-top:14px}
+.cardtable.contact td{padding:0;border:0;font-size:15px;color:var(--slate)}
+.cardtable.contact td::before{content:none}
+.cardtable.contact td.ck{font-family:var(--cond);font-weight:600;font-size:18px;color:var(--ink);margin-bottom:8px}
+@media(max-width:900px){.contact tbody{grid-template-columns:1fr;gap:22px}}
+.still .player-top i{animation-play-state:paused}
+@media(max-width:900px){.testrow{grid-template-columns:1fr}}
+@media(max-width:640px){
+.inds .ind{display:flex}
+.inds .ind td.vcell{border-right:0;border-bottom:1px solid var(--steel-2);display:block}
+.inds .ind td.vcell canvas{max-width:230px;margin:0 auto}
+}
+.strip-foot p{flex:1 1 100%}
+.proc .sub{margin-top:clamp(34px,4vw,52px)}
+
+/* ---------- capping page layout (header, footer, colours and type come from the base sheet) ---------- */
+.sec>.wrap>.links:last-child{margin-top:28px}
+#hero-player .chapters{grid-template-columns:repeat(5,1fr)}
+.time{font-family:var(--mono);font-size:11px;color:#8DA3C8;min-width:84px;text-align:right}
+.paused .player-top i{animation-play-state:paused}
+.h3big{font-size:clamp(21px,1.9vw,27px);margin-bottom:12px}
+.block{margin-top:clamp(42px,5vw,70px)}
+
+/* selection walkthrough */
+.walk{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(24px,3.4vw,48px);align-items:start}
+.wsteps{list-style:none;margin:0;padding:0;border-top:1px solid var(--steel-2);counter-reset:w}
+.wsteps li{counter-increment:w;border-bottom:1px solid var(--steel-2)}
+.wstep{display:block;width:100%;text-align:left;background:none;border:0;cursor:pointer;font:inherit;color:var(--slate);font-size:15px;line-height:1.5;padding:15px 14px 16px 58px;position:relative}
+.wstep::before{content:counter(w);position:absolute;left:10px;top:15px;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--navy);color:var(--navy);display:grid;place-items:center;font-family:var(--mono);font-size:13px}
+.wstep strong{display:block;font-family:var(--cond);font-size:18px;color:var(--ink)}
+.wstep:hover{background:var(--steel)}
+.wstep[aria-pressed=true]{background:var(--steel)}
+.wstep[aria-pressed=true]::before{background:var(--orange);border-color:var(--orange);color:#fff}
+.wstep i{position:absolute;left:0;right:0;bottom:-1px;height:3px;background:var(--orange);transform:scaleX(0);transform-origin:left}
+.walk .player{position:sticky;top:96px}
+
+/* closure cards */
+.closures{grid-template-columns:repeat(5,1fr);gap:1px;background:var(--steel-2);border:1px solid var(--steel-2)}
+.closures .card{background:#fff}
+.closures .card td:not(.vcell){padding-inline:15px}
+.mgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;margin-top:clamp(38px,4vw,56px)}
+.mp{background:#fff;border:1px solid var(--steel-2);display:flex;flex-direction:column}
+.mp canvas{background:#EEF2F7;border-bottom:1px solid var(--steel-2)}
+.mp .body{padding:24px 26px 26px}
+.mp h3{font-size:clamp(20px,1.7vw,24px);margin-bottom:11px}
+.mp p{font-size:15px;color:var(--slate)}
+.mp p:last-child{margin-bottom:0}
+.mp ul{margin:0;padding:0;list-style:none;border-top:1px solid var(--steel-2)}
+.mp li{padding:10px 0;border-bottom:1px solid var(--steel-2);font-size:14.5px;color:var(--slate)}
+.mp li:last-child{border-bottom:0;padding-bottom:0}
+.mp li strong{color:var(--navy);font-family:var(--cond);font-size:15.5px}
+.mp .links{margin-top:6px}
+
+/* bottle compatibility */
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;list-style:none;margin:0;padding:0}
+.tiles li{border:1px solid var(--steel-2);background:#fff}
+.tiles canvas{border-bottom:1px solid var(--steel-2)}
+.tiles p{margin:0;padding:16px 20px 19px;font-size:14.5px;color:var(--slate)}
+.tiles strong{display:block;font-family:var(--cond);font-size:18px;color:var(--navy);margin-bottom:3px}
+.checks{list-style:none;margin:6px 0 20px;padding:0;border-top:1px solid var(--steel-2)}
+.checks li{padding:10px 0 10px 28px;border-bottom:1px solid var(--steel-2);position:relative;font-size:15px}
+.checks li::before{content:"";position:absolute;left:3px;top:17px;width:11px;height:6px;border-left:2px solid var(--orange);border-bottom:2px solid var(--orange);transform:rotate(-45deg)}
+
+/* torque console */
+.torq .duo{margin-top:8px;align-items:start}
+.torq .duo p{color:#C6D4E9}
+.torq .frame{background:var(--navy-deep);border-color:var(--navy-line)}
+.tq tbody tr{cursor:pointer;transition:background .25s}
+.tq tbody tr.on{background:rgba(236,95,26,.20)}
+.tq tbody tr.on td:first-child{box-shadow:inset 3px 0 0 var(--orange)}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--navy-line);border:1px solid var(--navy-line);list-style:none;margin:16px 0 20px;padding:0}
+.trio li{background:var(--navy-deep);padding:20px 22px;font-size:14.5px;color:#B6C7E0}
+.trio strong{display:block;font-family:var(--cond);font-size:19px;color:#fff;margin-bottom:6px}
+.torq .block>p{color:#C6D4E9;max-width:80ch}
+.testgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,3.4vw,48px);align-items:center;margin:18px 0 18px}
+.seq{list-style:none;margin:0;padding:0;counter-reset:q;border-top:1px solid var(--navy-line)}
+.seq li{counter-increment:q;position:relative;padding:13px 12px 13px 52px;border-bottom:1px solid var(--navy-line);font-size:15px;color:#C6D4E9;transition:background .3s}
+.seq li::before{content:counter(q);position:absolute;left:10px;top:12px;width:27px;height:27px;border-radius:50%;border:1.5px solid var(--orange);display:grid;place-items:center;font-family:var(--mono);font-size:12px;color:#fff}
+.seq li.on{background:rgba(255,255,255,.07)}
+.seq li.on::before{background:var(--orange)}
+.faults{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;list-style:none;margin:16px 0 0;padding:0}
+.faults li{background:var(--navy-deep);border:1px solid var(--navy-line);display:grid;grid-template-columns:150px 1fr;align-items:center}
+.faults canvas{height:auto}
+.faults p{margin:0;padding:12px 16px;font-size:14px;color:#B6C7E0}
+.faults strong{display:block;font-family:var(--cond);font-size:17px;color:#fff}
+
+/* speed */
+.defs{display:grid;grid-template-columns:repeat(3,1fr);list-style:none;margin:0 0 30px;padding:0;border-top:1px solid var(--steel-2);border-bottom:1px solid var(--steel-2)}
+.defs li{padding:18px 22px;border-right:1px solid var(--steel-2);font-size:14.5px;color:var(--slate)}
+.defs li:first-child{padding-left:0}.defs li:last-child{border-right:0}
+.defs strong{display:block;font-family:var(--cond);font-size:18px;color:var(--ink)}
+table.speed{table-layout:auto}
+table.speed th:last-child{width:38%}
+.vr{display:flex;align-items:center;gap:16px}
+table.speed .v{flex:none;min-width:104px;font-variant-numeric:tabular-nums}
+.rng{flex:1;height:8px;border-radius:4px;position:relative;min-width:80px;background:linear-gradient(90deg,transparent calc(33.33% - 1px),#C9D2DF 33.33%,transparent calc(33.33% + 1px),transparent calc(66.66% - 1px),#C9D2DF 66.66%,transparent calc(66.66% + 1px)),#EDF0F5}
+.rng i{position:absolute;top:0;bottom:0;border-radius:4px;background:var(--navy);transform:scaleX(0);transform-origin:left;transition:transform .8s ease}
+.speed tr.seen .rng i{transform:scaleX(1)}
+.speed tbody tr:hover{background:var(--steel)}
+.speed tbody tr:hover .rng i{background:var(--orange)}
+.film+.after{margin-top:0}
+
+/* feeding */
+.feeds{grid-template-columns:repeat(4,1fr);gap:22px}
+.feeds .card{background:#fff;border:1px solid var(--steel-2)}
+
+/* machine types */
+.subcats{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;margin-top:clamp(34px,4vw,50px)}
+.subcat{border:1px solid var(--steel-2);display:flex;flex-direction:column;background:#fff}
+.subcat:hover{border-color:var(--navy)}
+.subcat .body{padding:25px 28px 28px;flex:1;display:flex;flex-direction:column}
+.subcat h3{font-size:clamp(23px,2.1vw,30px);margin-bottom:10px}
+.subcat p{color:var(--slate);flex:1}
+.subcat .btn{align-self:flex-start}
+.utils{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--steel-2);border:1px solid var(--steel-2);list-style:none;margin:16px 0 18px;padding:0}
+.utils li{background:var(--steel);padding:18px 20px;font-size:14.5px;color:var(--slate)}
+.utils strong{display:block;font-family:var(--cond);font-size:18px;color:var(--navy);margin-bottom:6px}
+
+/* packaging line */
+.film.flat{margin-bottom:0}
+.film.wide canvas{min-width:760px}
+.film.fit canvas{min-width:0}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);list-style:none;margin:0 0 30px;padding:0;counter-reset:f;background:#fff;border:1px solid var(--steel-2);border-top:0}
+.flow li{counter-increment:f;padding:18px 22px;border-right:1px solid var(--steel-2);font-size:14.5px;color:var(--slate)}
+.flow li:last-child{border-right:0}
+.flow strong{display:block;font-family:var(--cond);font-size:18px;color:var(--ink)}
+.flow strong::before{content:counter(f) ". ";color:var(--orange)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,3vw,48px);color:var(--slate)}
+.pair p{margin:0}
+
+/* manufacturing */
+.proc .testrow .links{margin-top:22px}
+.certs{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--navy-line);border:1px solid var(--navy-line);list-style:none;margin:16px 0 0;padding:0}
+.certs li{background:var(--navy-deep);padding:20px 22px;font-size:14.5px;color:#B6C7E0}
+.certs strong{display:block;font-family:var(--cond);font-size:19px;color:#fff;margin-bottom:6px}
+
+/* projects, faq, contact, request */
+.projs3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.projs3 .proj:last-child:nth-child(odd){grid-column:auto;display:flex}
+.projs3 .proj:last-child:nth-child(odd) canvas{border-right:0;border-bottom:1px solid var(--steel-2)}
+.projs3 .proj:last-child:nth-child(odd) .body{justify-content:flex-start}
+.projs3 .proj:last-child:nth-child(odd) p{flex:0}
+.projs3 .proj p{flex:0}
+.projs3 .proj .links{margin-top:auto}
+.faqgrid{display:grid;grid-template-columns:.7fr 1.3fr;gap:clamp(24px,4vw,64px);align-items:start}
+.faqgrid .head{position:sticky;top:110px;margin:0}
+.faqgrid .faq{max-width:none;border-top:1px solid var(--steel-2)}
+.contacts{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;list-style:none;margin:0 0 26px;padding:0}
+.contacts li{border-top:1.5px solid var(--navy);padding-top:14px;font-size:15px;color:var(--slate)}
+.contacts strong{display:block;font-family:var(--cond);font-size:18px;color:var(--ink);margin-bottom:6px}
+.ask{display:grid;grid-template-columns:1fr 1.15fr;gap:26px}
+.ask>div{border:1px solid var(--navy-line);background:var(--navy);padding:24px 28px 26px}
+.ask>div:first-child{border-top:3px solid var(--orange)}
+.ask h3{margin-bottom:14px}
+.ask ol,.ask ul{margin:0;padding:0;list-style:none;color:#C6D4E9}
+.ask ol{counter-reset:a}
+.ask ol li{counter-increment:a;position:relative;padding:11px 0 11px 42px;border-top:1px solid var(--navy-line)}
+.ask ol li::before{content:counter(a);position:absolute;left:0;top:10px;width:27px;height:27px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-family:var(--mono);font-size:12px}
+.ask ul{columns:2;column-gap:28px}
+.ask ul li{break-inside:avoid;padding:11px 0 11px 20px;border-top:1px solid var(--navy-line);position:relative}
+.ask ul li::before{content:"";position:absolute;left:0;top:20px;width:8px;height:8px;border:1.5px solid var(--orange)}
+.final .head{margin-bottom:clamp(26px,3vw,38px)}
+.final .head .lede{color:#C6D4E9}
+
+@media(max-width:1180px){
+.closures{grid-template-columns:repeat(6,1fr)}
+.closures .card{grid-column:span 2}
+.closures .card:nth-child(n+4){grid-column:span 3}
+.faults{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:1080px){
+.feeds{grid-template-columns:repeat(2,1fr)}
+.utils{grid-template-columns:repeat(2,1fr)}
+.projs3{grid-template-columns:1fr 1fr}
+.tiles{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:900px){
+.mgrid,.subcats,.testgrid,.faqgrid,.ask,.pair{grid-template-columns:1fr}
+.walk{display:flex;flex-direction:column;align-items:stretch}
+.walk .player{position:sticky;top:75px;z-index:5;order:-1}
+.walk .player canvas{max-width:520px;margin:0 auto}
+.walk .player .player-top{display:none}
+.faqgrid .head{position:static}
+.trio,.defs,.certs,.contacts{grid-template-columns:1fr}
+.defs li{border-right:0;padding-left:0;border-bottom:1px solid var(--steel-2)}.defs li:last-child{border-bottom:0}
+.flow{grid-template-columns:repeat(2,1fr)}
+.flow li{border-bottom:1px solid var(--steel-2)}
+.contacts{gap:22px}
+.torq .duo{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+.closures,.feeds,.utils,.tiles,.faults,.flow,.projs3{grid-template-columns:1fr}
+.closures .card,.closures .card:nth-child(n+4){grid-column:auto}
+.closures .vcell canvas,.feeds .vcell canvas{max-width:380px;margin:0 auto}
+.flow li{border-right:0}
+#hero-player .chapters{grid-template-columns:repeat(6,1fr)}
+#hero-player .chapters button{grid-column:span 2;border-bottom:1px solid var(--navy-line)}
+#hero-player .chapters button:nth-child(n+4){grid-column:span 3}
+.faults li{grid-template-columns:128px 1fr}
+.vr{display:block}
+table.speed .v{display:block}
+.rng{display:block;margin-top:6px}
+.ask ul{columns:1}
+.ask>div{padding:20px 18px}
+.time{min-width:74px}
+}
+@media(prefers-reduced-motion:reduce){.rng i{transform:scaleX(1)}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.jvanpack.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.jvanpack.com/products/"}, {"@type": "ListItem", "position": 3, "name": "Capping Machines", "item": "https://www.jvanpack.com/products/capping-machines/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Automatic Capping Machine", "url": "https://www.jvanpack.com/products/capping-machines/automatic-capping-machines/"}, {"@type": "ListItem", "position": 2, "name": "Semi Automatic Capping Machine", "url": "https://www.jvanpack.com/products/capping-machines/semi-automatic-capping-machines/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can one capping machine run two closure types?", "acceptedAnswer": {"@type": "Answer", "text": "Sometimes. The answer depends on how each closure is applied. Similar screw caps may share one head with change parts. Different actions, such as pressing and screwing, can call for separate units. Our Malaysia line used two machines. Submit both closures for a physical comparison before deciding."}}, {"@type": "Question", "name": "Can one bottle capper handle different cap sizes?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, within its design range. Check torque as well as diameter, because a cap may fit the head yet need more force. Trial the smallest and largest sizes. Record both settings and identify every part that operators need to exchange."}}, {"@type": "Question", "name": "When is an automatic cap feeder worthwhile?", "acceptedAnswer": {"@type": "Answer", "text": "Consider a feeder when hand placement limits your output. Time an operator using real caps, then compare that rate with your target. Also review cap shape, refill access and floor space. Pumps and unusual closures need a feeding trial before approval."}}, {"@type": "Question", "name": "How should capping speed be tested?", "acceptedAnswer": {"@type": "Answer", "text": "Capping speed should be tested with your bottles and caps during a continuous run. Count accepted packs only. Include a refill and format change if normal production involves them. Divide accepted bottles by total minutes to calculate the observed operating rate."}}, {"@type": "Question", "name": "How tight should a bottle cap be?", "acceptedAnswer": {"@type": "Answer", "text": "A cap should meet the range set by its closure supplier and pass your leak test. Check it with the real bottle and product. Repeat the evaluation after changing the cap, liner, bottle or supplier, even when their dimensions appear identical."}}, {"@type": "Question", "name": "What is the difference between a capper and a cap tightener?", "acceptedAnswer": {"@type": "Answer", "text": "A cap tightener secures a closure that is already on the bottle. A capper may also sort, feed and place it first. Product names vary between listings, so compare the stated feeding method and daily operator tasks before selecting equipment."}}, {"@type": "Question", "name": "Is induction sealing the same as vacuum capping?", "acceptedAnswer": {"@type": "Answer", "text": "No. Vacuum capping removes air while closing a container, commonly a glass jar with a metal lid. Induction sealing uses an electromagnetic field to heat a foil liner. That liner bonds to the container mouth after the cap has been applied."}}, {"@type": "Question", "name": "Are you a bottle capping machine manufacturer or a trading company?", "acceptedAnswer": {"@type": "Answer", "text": "We are a manufacturer in Wenzhou, China, with over ten years in packaging machinery. Our engineers work in the same building as the workshop. Buyers can verify this through a factory visit, an independent inspector or a live machine test."}}]}</script>
+</head>
+<body>
+<div class="util"><div class="wrap">
+<span style="font-family:var(--mono);font-size:12px">WENZHOU JVAN MACHINERY CO., LTD.</span>
+<span class="sp">
+<a href="/">English</a>
+<a href="https://es.jvanpack.com/">Español</a>
+<a href="tel:+8618358756313">+86-183-5875-6313</a>
+<a href="mailto:jvan@jvanpack.com">jvan@jvanpack.com</a>
+</span>
+</div></div>
+<header><div class="wrap nav">
+<a class="logo" href="/"><span class="mark"></span><b>JVAN PACK</b></a>
+<nav class="main">
+<a href="/products/">Products</a>
+<a href="/line-systems/">Complete Lines</a>
+<a href="/solutions/">Solutions</a>
+<a href="/case-studies/">Case Studies</a>
+<a href="/support/">Support</a>
+<a href="/about/">About</a>
+<a href="/contact/">Contact</a>
+</nav>
+<a class="btn btn-p nav-cta" href="/request-a-quote/">Request a Quote</a>
+<button class="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+</div></header>
+<main>
+<section class="hero">
+<div class="wrap">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> → <a href="/products/">Products</a> → <span aria-current="page">Capping Machines</span></nav>
+<div class="hero-grid">
+<div>
+<div class="eyebrow">Capping Machines · Wenzhou Jvan Machinery Co., Ltd.</div>
+<h1>Choose a capping machine that fits your cap</h1>
+<p class="lede">Jvan Pack is a bottle capping machine manufacturer in Wenzhou, China. We configure equipment for screw, pump, trigger, press-on and vacuum lug closures. Each setup is confirmed with your samples.</p>
+<p class="body">A capping machine applies or tightens the closure that seals a filled container. A poor match can cause leaks, damaged caps and line stoppages. In this guide, you will compare closure types, torque, speed, cap feeding and testing.</p>
+<div class="cta-row"><a class="btn btn-p" href="/request-a-quote/">Send Your Cap and Bottle Details</a><a class="btn btn-l" href="#closure-types">Compare closure types</a></div>
+</div>
+<div class="player" id="hero-player">
+<div class="player-top"><span><i></i>Prototype animation</span><span>Capping line</span></div>
+<canvas data-scene="hero" role="img" aria-label="Bottles moving along a conveyor while a closure is placed, applied and checked"></canvas>
+<div class="player-bar"><button type="button" class="pbtn" data-state="playing" aria-label="Pause this animation"><svg class="i-pause" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1h3v10H2zM7 1h3v10H7z"/></svg><svg class="i-play" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg></button><div class="track"><span></span></div><span class="time" aria-hidden="true"></span></div>
+<div class="chapters" role="group" aria-label="Choose a closure type"><button type="button" data-for="hero-player" aria-pressed="true">Screw</button><button type="button" data-for="hero-player" aria-pressed="false">Pump</button><button type="button" data-for="hero-player" aria-pressed="false">Trigger</button><button type="button" data-for="hero-player" aria-pressed="false">Press-on</button><button type="button" data-for="hero-player" aria-pressed="false">Vacuum lug</button></div>
+</div>
+</div>
+</div>
+<div class="strip"><div class="wrap">
+<dl><div><dt>Experience</dt><dd>Over 10 years</dd></div><div><dt>Export reach</dt><dd>80+ countries</dd></div><div><dt>Custom build</dt><dd>15 to 20 days</dd></div><div><dt>Warranty</dt><dd>12 months</dd></div><div><dt>Testing</dt><dd>Sample-based machine testing</dd></div></dl>
+<div class="strip-foot"><p>Custom build time excludes shipping. Our listed agents include partners in Thailand, Greece and Slovakia.</p><a class="link" href="/about/global-network/">See our export markets and local partners</a></div>
+</div></div>
+</section>
+<section class="sec" id="selection-steps"><div class="wrap">
+<div class="head"><div class="rule"></div><h2>How to select a capping machine in seven steps</h2><p class="lede">Seven decisions narrow the choice of capping machine, from closure type to final test.</p></div>
+<div class="walk"><ol class="wsteps"><li><button type="button" class="wstep" data-for="walk-player" aria-pressed="true"><strong>Identify the closure:</strong> Record the type: screw, pump, trigger, press-on or lug.<i></i></button></li><li><button type="button" class="wstep" data-for="walk-player" aria-pressed="false"><strong>Measure the cap:</strong> Record diameter, height, material and liner. The liner is the inner sealing layer.<i></i></button></li><li><button type="button" class="wstep" data-for="walk-player" aria-pressed="false"><strong>Confirm torque:</strong> Obtain the tightening range from your closure supplier.<i></i></button></li><li><button type="button" class="wstep" data-for="walk-player" aria-pressed="false"><strong>Set the output target:</strong> State how many finished bottles you need each hour.<i></i></button></li><li><button type="button" class="wstep" data-for="walk-player" aria-pressed="false"><strong>Choose cap feeding:</strong> Compare operator placement, a cap elevator and a vibrating feeder.<i></i></button></li><li><button type="button" class="wstep" data-for="walk-player" aria-pressed="false"><strong>Check the bottle:</strong> Record its shape, material, height and neck size.<i></i></button></li><li><button type="button" class="wstep" data-for="walk-player" aria-pressed="false"><strong>Test real samples:</strong> Verify tightness, leakage and timed output before approval.<i></i></button></li></ol>
+<div class="player" id="walk-player"><div class="player-top"><span><i></i>Prototype animation</span><span>Selection steps</span></div>
+<canvas data-scene="walk" role="img" aria-label="Animation of the selected step"></canvas>
+<div class="player-bar"><button type="button" class="pbtn" data-state="playing" aria-label="Pause this animation"><svg class="i-pause" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1h3v10H2zM7 1h3v10H7z"/></svg><svg class="i-play" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z"/></svg></button><div class="track"><span></span></div><span class="time" aria-hidden="true"></span></div></div></div>
+</div></section>
+<section class="sec tint" id="closure-types"><div class="wrap">
+<div class="head"><div class="rule"></div><h2>Capping methods for each closure type</h2><p class="lede">Closure geometry, meaning the cap's shape and fit, determines how a bottle capper must apply it.</p></div>
+<table class="cardtable" role="table" aria-label="Capping methods for each closure type"><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Closure</th><th scope="col" role="columnheader">Application method</th><th scope="col" role="columnheader">Listed Jvan options</th><th scope="col" role="columnheader">Confirm before ordering</th></tr></thead><tbody class="closures" role="rowgroup"><tr class="card" role="row"><td class="vcell" role="presentation"><canvas data-scene="c-screw" role="img" aria-label="Chuck head turning a screw cap onto a bottle"></canvas></td><td role="cell" class="t" data-label="Closure">Screw cap</td><td role="cell" data-label="Application method">A chuck or spindle wheels tighten it to the set specification</td><td role="cell" data-label="Listed Jvan options">CDXGZ-1, CDX-1, QDX-M, YL-P servo</td><td role="cell" data-label="Confirm before ordering">Diameter, height and torque range</td></tr><tr class="card" role="row"><td class="vcell" role="presentation"><canvas data-scene="c-pump" role="img" aria-label="Pump cap lowered with its dip tube and tightened"></canvas></td><td role="cell" class="t" data-label="Closure">Pump cap</td><td role="cell" data-label="Application method">The dip tube sits inside the bottle; the collar is tightened</td><td role="cell" data-label="Listed Jvan options">CDX-1, YL-P tightener, CDX-500</td><td role="cell" data-label="Confirm before ordering">Tube length, collar size and head direction</td></tr><tr class="card" role="row"><td class="vcell" role="presentation"><canvas data-scene="c-trigger" role="img" aria-label="Trigger sprayer lowered and its collar tightened"></canvas></td><td role="cell" class="t" data-label="Closure">Trigger sprayer</td><td role="cell" data-label="Application method">The tube enters the bottle; the threaded collar is tightened</td><td role="cell" data-label="Listed Jvan options">CDX-1, YL-P tightener, CDX-500</td><td role="cell" data-label="Confirm before ordering">Tube length, collar size and trigger direction</td></tr><tr class="card" role="row"><td class="vcell" role="presentation"><canvas data-scene="c-press" role="img" aria-label="Pressing head seating a press-on cap"></canvas></td><td role="cell" class="t" data-label="Closure">Press-on cap</td><td role="cell" data-label="Application method">Controlled downward pressure seats it on the neck</td><td role="cell" data-label="Listed Jvan options">Selected after sample testing</td><td role="cell" data-label="Confirm before ordering">Closure fit and bottle strength</td></tr><tr class="card" role="row"><td class="vcell" role="presentation"><canvas data-scene="c-lug" role="img" aria-label="Vacuum bell closing a lug cap on a glass jar"></canvas></td><td role="cell" class="t" data-label="Closure">Vacuum lug cap</td><td role="cell" data-label="Application method">Air is removed as the lug cap is closed</td><td role="cell" data-label="Listed Jvan options">ZK-1, ZK-2, ZK-4; QDX-5130 for tinplate caps</td><td role="cell" data-label="Confirm before ordering">Jar finish, cap style and vacuum level</td></tr></tbody></table>
+<p class="after">A physical trial settles the head, feeder and settings. Some model codes cover several machines, so quote the full name.</p>
+<div class="mgrid"><article class="mp"><canvas data-scene="d-chuck" role="img" aria-label="A chuck closing a cap from above beside spindle wheels closing a cap from the sides"></canvas><div class="body"><h3>Screw caps: chuck or spindle capping</h3><p>Chuck capping grips the cap from above and turns it onto the thread. Spindle capping, also called wheel capping, uses rotating wheels against its sides.</p><p>Cap shape, material and output target guide the selection. Tall, domed or irregular closures need a physical trial with either method.</p><p>The CDXGZ-1 combines cap sorting, feeding and chuck tightening. Its standard listed cap range is 25 to 50 mm.</p></div></article><article class="mp"><canvas data-scene="d-diptube" role="img" aria-label="A dip tube entering a bottle before wheels tighten the collar"></canvas><div class="body"><h3>Pump caps and trigger sprayers</h3><p>The dip tube must sit inside the bottle before the threaded collar is tightened. Tube length, collar dimensions and head direction all affect machine fit.</p><p>An operator may need to place long or curved tubes. The YL-P cap tightener lists a four-wheel head for lotion pumps and trigger sprays. The same head covers dropper, disc top and round caps.</p></div></article><article class="mp"><canvas data-scene="d-press" role="img" aria-label="Press-on caps seated by a pressing head, a roller and a belt"></canvas><div class="body"><h3>Press-on caps</h3><p>A press-on closure engages the neck under downward pressure, without a full tightening turn. A pressing head, roller or belt supplies that force.</p><p>The cap and neck must match closely for a complete seal. The bottle also needs enough strength to stay stable under load. We select the pressing arrangement after checking your samples.</p></div></article><article class="mp"><canvas data-scene="d-lug" role="img" aria-label="Conventional lug capping beside vacuum lug capping of glass jars"></canvas><div class="body"><h3>Lug caps: conventional and vacuum capping</h3><p>A lug cap uses small tabs that catch the jar thread. It locks with a partial turn. Conventional capping closes the lid without drawing air from the jar.</p><p>Vacuum capping removes air during closing. The pressure difference then helps hold the lid against its seal.</p><ul><li><strong>Conventional lug capping:</strong> QDX-M lug capper with cap feeder, or the semi-automatic three-head jar capper. Neither listing describes a vacuum function.</li><li><strong>Semi-automatic vacuum capping:</strong> ZK-1, ZK-2 and ZK-4, listed for lug or twist-off lids.</li><li><strong>Automatic vacuum capping:</strong> QDX-5130, listed for glass containers with tinplate caps. Confirm your lug style by sample.</li></ul></div></article><article class="mp"><canvas data-scene="d-ropp" role="img" aria-label="Forming rollers shaping an aluminum cap shell onto a bottle neck"></canvas><div class="body"><h3>ROPP aluminum caps</h3><p>ROPP means roll-on pilfer-proof. Forming rollers shape an aluminum shell onto the neck, leaving a ring that breaks on opening.</p><p>The process requires a compatible neck finish and a dedicated forming head. One YTSP filling and capping model is listed for ROPP closures. Its head has a rolling wheel and a locking wheel.</p></div></article><article class="mp"><canvas data-scene="d-induction" role="img" aria-label="An induction coil heating a foil liner on a capped bottle"></canvas><div class="body"><h3>Vial caps, corks and induction seals</h3><p>Vial caps and corks go through a separate sample review. Induction sealing is not a capping action. It bonds a foil liner to the container mouth after capping.</p><div class="links"><a class="link" href="/products/sealing-machines/">View induction and other sealing equipment</a></div></div></article></div>
+</div></section>
+<section class="sec" id="bottle-compatibility"><div class="wrap">
+<div class="head"><div class="rule"></div><h2>Bottle compatibility and format changeover</h2><p class="lede">A capper must hold each container securely while the head applies force. Bottle shape and material affect clamps, guides and conveyor stability.</p></div>
+<ul class="tiles"><li><canvas data-scene="b-round" role="img" aria-label="Round bottle held by side supports"></canvas><p><strong>Round bottles:</strong> They center easily but can rotate without firm side support.</p></li><li><canvas data-scene="b-square" role="img" aria-label="Guides keeping a square bottle in one orientation"></canvas><p><strong>Square and oval bottles:</strong> Guides must hold the same orientation at the capping point.</p></li><li><canvas data-scene="b-glass" role="img" aria-label="Glass jar height and contact points checked"></canvas><p><strong>Glass jars:</strong> Height variation and contact points need review to protect the glass.</p></li><li><canvas data-scene="b-plastic" role="img" aria-label="Thin plastic bottle deforming under pressure"></canvas><p><strong>Plastic bottles:</strong> Thin walls can deform under clamping or downward pressure.</p></li><li><canvas data-scene="b-light" role="img" aria-label="Light tall bottle steadied by supports"></canvas><p><strong>Lightweight containers:</strong> Tall or light packs may tip and need extra support.</p></li><li><canvas data-scene="b-narrow" role="img" aria-label="Cap aligned over a narrow bottle neck"></canvas><p><strong>Narrow-neck containers:</strong> Accurate neck positioning helps each cap start straight.</p></li></ul>
+<div class="duo"><div><h3 class="h3big">Parts and settings changed between formats</h3><p>A new bottle or cap can affect several parts of the machine:</p><ul class="checks"><li>Bottle guides and clamping parts</li><li>Capping head height</li><li>Chucks or spindle wheels</li><li>Cap feeder tracks and drop guides</li><li>Torque, timing and vacuum settings</li></ul><p>Your quotation should identify every change part and adjustment. Include a timed changeover in the acceptance test. The ZK-1 lists a one-minute change without replacement parts, within its size range.</p></div>
+<div class="frame"><canvas data-scene="change" role="img" aria-label="Guides, head height and chuck changing for a different container"></canvas></div></div>
+</div></section>
+<section class="sec proc torq" id="torque-control"><div class="wrap">
+<div class="head"><div class="rule"></div><h2>Capping torque: setting, control and verification</h2><p class="lede">Torque is the rotational force used to tighten a closure. It is measured in pound-inches (lb-in) or newton-meters (N·m).</p><p class="lede">Low torque can leave a pack leaking. Excess torque can strip threads, damage liners or crack caps. A production bottle capper must repeat the approved setting consistently.</p></div>
+<div class="duo"><div><h3 class="h3big">Initial torque estimate for screw caps</h3><p>A common rough estimate sets the lb-in figure at half the cap diameter in millimeters. Use it only to plan initial trials.</p><div class="tw"><table class="data stack tq"><thead><tr><th scope="col">Cap diameter</th><th scope="col">Initial trial estimate in lb-in</th><th scope="col">Equivalent in N·m</th></tr></thead><tbody><tr tabindex="0"><td data-label="Cap diameter">18 mm</td><td data-label="Initial trial estimate in lb-in">9</td><td data-label="Equivalent in N·m">1.0</td></tr><tr tabindex="0"><td data-label="Cap diameter">24 mm</td><td data-label="Initial trial estimate in lb-in">12</td><td data-label="Equivalent in N·m">1.4</td></tr><tr tabindex="0"><td data-label="Cap diameter">28 mm</td><td data-label="Initial trial estimate in lb-in">14</td><td data-label="Equivalent in N·m">1.6</td></tr><tr tabindex="0"><td data-label="Cap diameter">38 mm</td><td data-label="Initial trial estimate in lb-in">19</td><td data-label="Equivalent in N·m">2.1</td></tr><tr tabindex="0"><td data-label="Cap diameter">48 mm</td><td data-label="Initial trial estimate in lb-in">24</td><td data-label="Equivalent in N·m">2.7</td></tr></tbody></table></div><p class="after">This estimate is not a selection or production specification. Cap material, neck finish, thread design, liner, product and seal requirements affect the final value. The closure supplier's range takes priority.</p></div>
+<div class="frame"><canvas data-scene="gauge" role="img" aria-label="Torque dial following the cap diameters in the estimate table"></canvas></div></div>
+<div class="block"><h3 class="h3big">Adjustment, control and verification</h3><ul class="trio"><li><strong>Adjustment:</strong> Operators change settings such as time or force. The CDXGZ-1, CDX-1 and QDX-M lug capper list adjustable capping and pressing time. The CDX-500 lists speed and tightening force settings.</li><li><strong>Control:</strong> The drive system governs tightening. The YL-P cap tightener lists cylinder-controlled torque, while the YL-P servo capper uses an electronically controlled motor. ZK-2, ZK-4 and QDX-5130 list settable torque.</li><li><strong>Verification:</strong> A torque tester checks finished packs. A machine setting alone does not prove the torque reached on each cap.</li></ul><p>The YL-P servo capper lists a maximum torque of 2.39 N·m and caps from 18 to 80 mm. Confirm that your required value falls within this limit, especially for large caps.</p></div>
+<div class="block"><h3 class="h3big">Cap torque test procedure</h3><div class="testgrid"><ol class="seq" data-run><li>Obtain the target range and test method from the closure supplier.</li><li>Cap a trial batch and record every setting.</li><li>Hold samples for the period set by that test method.</li><li>Measure removal torque, which is the force needed to open the cap.</li><li>Inspect each seal and complete a leak test.</li><li>Save the approved settings for that cap and bottle.</li></ol>
+<div class="frame"><canvas data-scene="tester" role="img" aria-label="Torque tester opening a cap while the reading rises to a peak"></canvas></div></div><p>Removal torque is not equal to applied torque. Judge readings against the supplier's removal range. Repeat checks during production and after any material or format change.</p></div>
+<div class="block"><h3 class="h3big">Common capping faults and checks</h3><ul class="faults"><li><canvas data-scene="f-leak" role="img" aria-label="Liquid dripping from a capped bottle"></canvas><p><strong>Leaking pack:</strong> Check removal torque, liner condition and neck finish.</p></li><li><canvas data-scene="f-crack" role="img" aria-label="A cap cracking under a capping head"></canvas><p><strong>Cracked cap:</strong> Review tightening force, alignment and cap material.</p></li><li><canvas data-scene="f-tilt" role="img" aria-label="A cap sitting tilted on the neck"></canvas><p><strong>Tilted cap:</strong> Inspect the chute, placement guide and bottle position.</p></li><li><canvas data-scene="f-slip" role="img" aria-label="A capping head slipping on a cap"></canvas><p><strong>Slipping head:</strong> Check chuck or wheel size and wear.</p></li><li><canvas data-scene="f-rotate" role="img" aria-label="A bottle rotating together with the capping head"></canvas><p><strong>Rotating bottle:</strong> Examine clamp pressure, guides and container shape.</p></li><li><canvas data-scene="f-vac" role="img" aria-label="A jar lid losing vacuum"></canvas><p><strong>Weak jar vacuum:</strong> Check the lid compound, jar rim and vacuum setting.</p></li></ul></div>
+</div></section>
+<section class="sec" id="capping-speed"><div class="wrap">
+<div class="head"><div class="rule"></div><h2>Capping machine speed by model</h2><p class="lede">The figures below come from individual product listings. The listings do not identify them as maximum or tested rates.</p></div>
+<ul class="defs"><li><strong>Maximum speed:</strong> The highest stated capacity.</li><li><strong>Tested speed:</strong> Output recorded in a documented trial.</li><li><strong>Operating speed:</strong> Expected output under agreed production conditions.</li></ul>
+<div class="tw"><table class="data stack speed"><thead><tr><th scope="col">Model</th><th scope="col">Type</th><th scope="col">Cap diameter</th><th scope="col">Listed bottles per minute</th></tr></thead><tbody><tr><td data-label="Model">Automatic bottle capper</td><td data-label="Type">Automatic</td><td data-label="Cap diameter">50 to 80 mm</td><td data-label="Listed bottles per minute"><div class="vr"><span class="v">16 to 20</span><span class="rng" aria-hidden="true"><i style="left:35.6%;width:8.9%"></i></span></div></td></tr><tr><td data-label="Model">CDXGZ-1</td><td data-label="Type">Automatic</td><td data-label="Cap diameter">25 to 50 mm standard</td><td data-label="Listed bottles per minute"><div class="vr"><span class="v">10 to 25</span><span class="rng" aria-hidden="true"><i style="left:22.2%;width:33.3%"></i></span></div></td></tr><tr><td data-label="Model">CDX-1 with cap feeder</td><td data-label="Type">Automatic</td><td data-label="Cap diameter">28 to 60 mm</td><td data-label="Listed bottles per minute"><div class="vr"><span class="v">15 to 25</span><span class="rng" aria-hidden="true"><i style="left:33.3%;width:22.2%"></i></span></div></td></tr><tr><td data-label="Model">CDX-1 desktop</td><td data-label="Type">Automatic</td><td data-label="Cap diameter">28 to 80 mm</td><td data-label="Listed bottles per minute"><div class="vr"><span class="v">15 to 25</span><span class="rng" aria-hidden="true"><i style="left:33.3%;width:22.2%"></i></span></div></td></tr><tr><td data-label="Model">QDX-M screw capper</td><td data-label="Type">Automatic</td><td data-label="Cap diameter">Confirm by sample</td><td data-label="Listed bottles per minute"><div class="vr"><span class="v">15 to 25</span><span class="rng" aria-hidden="true"><i style="left:33.3%;width:22.2%"></i></span></div></td></tr><tr><td data-label="Model">QDX-M lug capper</td><td data-label="Type">Automatic</td><td data-label="Cap diameter">Custom</td><td data-label="Listed bottles per minute"><div class="vr"><span class="v">15 to 25</span><span class="rng" aria-hidden="true"><i style="left:33.3%;width:22.2%"></i></span></div></td></tr><tr><td data-label="Model">QDX-5130 vacuum capper</td><td data-label="Type">Automatic</td><td data-label="Cap diameter">40 to 80 mm, custom available</td><td data-label="Listed bottles per minute"><div class="vr"><span class="v">35 to 40</span><span class="rng" aria-hidden="true"><i style="left:77.8%;width:11.1%"></i></span></div></td></tr><tr><td data-label="Model">QDX-2 double-head servo</td><td data-label="Type">Automatic</td><td data-label="Cap diameter">20 to 120 mm</td><td data-label="Listed bottles per minute"><div class="vr"><span class="v">About 25 to 42</span><span class="rng" aria-hidden="true"><i style="left:55.6%;width:37.8%"></i></span></div></td></tr><tr><td data-label="Model">YL-P servo capper</td><td data-label="Type">Semi-automatic</td><td data-label="Cap diameter">18 to 80 mm</td><td data-label="Listed bottles per minute"><div class="vr"><span class="v">25 to 30</span><span class="rng" aria-hidden="true"><i style="left:55.6%;width:11.1%"></i></span></div></td></tr><tr><td data-label="Model">YL-P cap tightener</td><td data-label="Type">Semi-automatic</td><td data-label="Cap diameter">25 to 50 mm</td><td data-label="Listed bottles per minute"><div class="vr"><span class="v">10 to 20</span><span class="rng" aria-hidden="true"><i style="left:22.2%;width:22.2%"></i></span></div></td></tr><tr><td data-label="Model">Three-head jar capper</td><td data-label="Type">Semi-automatic</td><td data-label="Cap diameter">10 to 50 mm</td><td data-label="Listed bottles per minute"><div class="vr"><span class="v">15 to 25</span><span class="rng" aria-hidden="true"><i style="left:33.3%;width:22.2%"></i></span></div></td></tr><tr><td data-label="Model">DDX-450 dropper tightener</td><td data-label="Type">Semi-automatic</td><td data-label="Cap diameter">20 to 50 mm</td><td data-label="Listed bottles per minute"><div class="vr"><span class="v">10 to 20</span><span class="rng" aria-hidden="true"><i style="left:22.2%;width:22.2%"></i></span></div></td></tr><tr><td data-label="Model">CDX-500</td><td data-label="Type">Semi-automatic</td><td data-label="Cap diameter">20 to 50 mm</td><td data-label="Listed bottles per minute"><div class="vr"><span class="v">10 to 20</span><span class="rng" aria-hidden="true"><i style="left:22.2%;width:22.2%"></i></span></div></td></tr><tr><td data-label="Model">ZK-1</td><td data-label="Type">Semi-automatic</td><td data-label="Cap diameter">35 to 100 mm</td><td data-label="Listed bottles per minute"><div class="vr"><span class="v">12 to 15</span><span class="rng" aria-hidden="true"><i style="left:26.7%;width:6.7%"></i></span></div></td></tr><tr><td data-label="Model">ZK-2</td><td data-label="Type">Semi-automatic</td><td data-label="Cap diameter">38 to 68 mm</td><td data-label="Listed bottles per minute"><div class="vr"><span class="v">4 to 6</span><span class="rng" aria-hidden="true"><i style="left:8.9%;width:4.4%"></i></span></div></td></tr><tr><td data-label="Model">ZK-4</td><td data-label="Type">Semi-automatic</td><td data-label="Cap diameter">38 to 68 mm</td><td data-label="Listed bottles per minute"><div class="vr"><span class="v">8 to 10</span><span class="rng" aria-hidden="true"><i style="left:17.8%;width:4.4%"></i></span></div></td></tr></tbody></table></div>
+<p class="after">QDX-2 and YL-P servo rates are converted from hourly listings. QDX-2 states 1,500 to 2,500 an hour. The YL-P servo states 1,500 to 1,800.</p>
+<div class="block"><h3 class="h3big">Listed speed and actual hourly output</h3><p class="lede">At 30 bottles per minute, the theoretical total is 1,800 an hour. Finished output also depends on uptime, cap supply, bottle spacing and downstream equipment.</p>
+<div class="film fit"><canvas data-scene="output" role="img" aria-label="Theoretical output running ahead of finished output as refills, inspections and changeovers stop the line"></canvas></div>
+<p class="after">Complex closures take longer to place. Unstable bottles can limit conveyor speed, while refills, inspections and changeovers interrupt production. Base capacity plans on accepted packs from a timed trial.</p></div>
+</div></section>
+<section class="sec tint" id="cap-feeding"><div class="wrap">
+<div class="head"><div class="rule"></div><h2>Cap feeding and sorting systems</h2><p class="lede">A feeder sorts loose caps, orients them and delivers them to the capping point. Cap geometry controls orientation. Cap size and output target determine feeder capacity and layout.</p></div>
+<table class="cardtable" role="table" aria-label="Cap feeding and sorting systems"><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Method</th><th scope="col" role="columnheader">Operation</th><th scope="col" role="columnheader">Typical use</th><th scope="col" role="columnheader">Listed example</th></tr></thead><tbody class="feeds" role="rowgroup"><tr class="card" role="row"><td class="vcell" role="presentation"><canvas data-scene="fd-hand" role="img" aria-label="An operator placing a cap before it is tightened"></canvas></td><td role="cell" class="t" data-label="Method">Operator placement</td><td role="cell" data-label="Operation">A person seats each cap before tightening</td><td role="cell" data-label="Typical use">Short runs, long pumps and triggers</td><td role="cell" data-label="Listed example">YL-P cap tightener</td></tr><tr class="card" role="row"><td class="vcell" role="presentation"><canvas data-scene="fd-elev" role="img" aria-label="A belt elevator lifting caps from a hopper"></canvas></td><td role="cell" class="t" data-label="Method">Cap elevator</td><td role="cell" data-label="Operation">An elevator moves caps from a hopper to the feed system</td><td role="cell" data-label="Typical use">Larger cap supply on automatic capping equipment</td><td role="cell" data-label="Listed example">QDX-M screw capper</td></tr><tr class="card" role="row"><td class="vcell" role="presentation"><canvas data-scene="fd-vib" role="img" aria-label="Caps climbing the track of a vibrating feeder"></canvas></td><td role="cell" class="t" data-label="Method">Vibrating feeder</td><td role="cell" data-label="Operation">Vibration advances caps along a shaped track</td><td role="cell" data-label="Typical use">Consistent closures that can be oriented</td><td role="cell" data-label="Listed example">CDX-1 with cap feeder</td></tr><tr class="card" role="row"><td class="vcell" role="presentation"><canvas data-scene="fd-mag" role="img" aria-label="A sorting disc passing caps to a capping head"></canvas></td><td role="cell" class="t" data-label="Method">Magazine sorting</td><td role="cell" data-label="Operation">Caps are sorted, applied and tightened</td><td role="cell" data-label="Typical use">Plastic screw caps</td><td role="cell" data-label="Listed example">CDXGZ-1</td></tr></tbody></table>
+<p class="after">A hopper is the bin that holds loose caps. The CDX-1 feeder has an exchangeable vibrating disc and adjustable height. A shaped guide controls where each cap drops.</p>
+<div class="duo"><div><h3 class="h3big">Bottle detection and missing-cap inspection</h3><p>A photoelectric sensor uses light to detect an arriving bottle. This feature appears on the CDXGZ-1, CDX-1 and QDX-M lug capper listings.</p><p>Bottle detection does not confirm cap presence. If your line needs missing-cap inspection or automatic rejection, include it in your inquiry. The quotation should state which of these functions are available.</p></div>
+<div class="frame"><canvas data-scene="sensor" role="img" aria-label="A sensor detecting bottles, including one without a cap"></canvas></div></div>
+<div class="duo flip"><div><h3 class="h3big">Information needed to select a cap feeder</h3><p>Matching cap and bottle samples give engineers the most reliable reference. Add cap diameter, height, liner type, dip tube length and clear photos of every design.</p></div>
+<div class="frame"><canvas data-scene="info" role="img" aria-label="Cap size, liner, dip tube and photos being recorded"></canvas></div></div>
+</div></section>
+<section class="sec" id="machine-types"><div class="wrap">
+<div class="head"><div class="rule"></div><h2>Automatic and semi-automatic capping machines</h2><p class="lede">Automation changes how containers move, how caps arrive and what the operator does.</p></div>
+<div class="tw"><table class="data stack"><thead><tr><th scope="col">Factor</th><th scope="col">Automatic</th><th scope="col">Semi-automatic</th></tr></thead><tbody><tr><td data-label="Factor">Bottle handling</td><td data-label="Automatic">Machine-driven, commonly by conveyor</td><td data-label="Semi-automatic">Usually positioned by an operator</td></tr><tr><td data-label="Factor">Cap supply</td><td data-label="Automatic">Automatic feeding on selected setups</td><td data-label="Semi-automatic">Often placed by hand</td></tr><tr><td data-label="Factor">Production fit</td><td data-label="Automatic">Repeated runs and connected lines</td><td data-label="Semi-automatic">Short runs, trials and frequent changes</td></tr><tr><td data-label="Factor">Operator role</td><td data-label="Automatic">Supply materials, monitor and inspect</td><td data-label="Semi-automatic">Load, place, activate and unload</td></tr></tbody></table></div>
+<div class="subcats"><article class="subcat"><canvas data-scene="ty-auto" role="img" aria-label="Automatic capper feeding caps and closing bottles on a conveyor"></canvas><div class="body"><h3>Automatic models</h3><p>Automatic capping equipment reduces manual handling at the closing station. The range includes screw, lug, vacuum and double-head servo configurations.</p><a class="btn btn-o" href="/products/capping-machines/automatic-capping-machines/">Explore automatic capping machine models</a></div></article><article class="subcat"><canvas data-scene="ty-semi" role="img" aria-label="An operator loading a bottle into a semi-automatic capper"></canvas><div class="body"><h3>Semi-automatic models</h3><p>Tabletop and operator-assisted models cover screw caps, pumps, droppers, jar lids and vacuum closing. They serve smaller batches, product trials and frequent format changes.</p><a class="btn btn-o" href="/products/capping-machines/semi-automatic-capping-machines/">Explore semi-automatic capping machine models</a></div></article></div>
+<div class="block"><h3 class="h3big">Machine power and air requirements</h3><p class="lede">Utilities differ by model. These examples show why each machine needs its own site check. Air pressure appears in megapascals (MPa).</p><ul class="utils"><li><strong>YL-P servo capper:</strong> Single-phase 220 V, 750 W; 0.5 to 0.6 MPa; 0.3 m³ of air per minute.</li><li><strong>QDX-5130:</strong> 110 to 220 V, 2.3 kW; 0.5 to 0.6 MPa; air use below 0.6 m³ per minute.</li><li><strong>QDX-M listings:</strong> 110 to 220 V, 356 W; 0.6 to 0.8 MPa; compressor of at least 3 kW, 100 L.</li><li><strong>ZK-2:</strong> 110 to 220 V, 0.55 kW; 0.4 to 0.6 MPa; compressor of at least 1.5 kW, 65 L.</li></ul><p class="after">These listings give 50/60 Hz. Before ordering, confirm voltage, frequency, phase, rated power, air pressure, air use and compressor capacity.</p></div>
+</div></section>
+<section class="sec tint" id="packaging-line"><div class="wrap">
+<div class="head"><div class="rule"></div><h2>Capping within a packaging line</h2><p class="lede">Capping links product filling with sealing and labeling. A typical bottle line follows this order:</p></div>
+<div class="film wide flat" tabindex="0" role="region" aria-label="Packaging line animation"><canvas data-scene="line" role="img" aria-label="Bottles passing filling, capping, induction sealing and labeling stations"></canvas></div>
+<ol class="flow"><li><strong>Filling machine:</strong> Measures product into the container.</li><li><strong>Capping machine:</strong> Applies and tightens the closure.</li><li><strong>Induction sealer, if required:</strong> Bonds the foil liner to the bottle mouth.</li><li><strong>Labeling machine:</strong> Applies the product label.</li></ol>
+<div class="pair"><p>The capper must receive filled, upright bottles and detect each arrival. Automatic capping equipment should match filler and labeler rates to limit queues and idle time.</p><p>A monoblock combines filling and capping in one frame. The standard YTSP model lists 20 to 40 bottles per minute. Its fill ranges are 5 to 100 ml or 20 to 500 ml.</p></div>
+<div class="duo"><div><h3 class="h3big">Quality inspection after capping</h3><p>Define how the line will check:</p><ul class="checks"><li>Cap presence and alignment</li><li>Closure tightness</li><li>Leakage</li><li>Separation of defective packs</li></ul><p>These checks may be manual or automated. The agreed quotation should list every included inspection and rejection function.</p></div>
+<div class="frame"><canvas data-scene="inspect" role="img" aria-label="A camera checking caps and a pusher separating a defective bottle"></canvas></div></div>
+<div class="links"><a class="link" href="/complete-lines/filling-capping-labeling-machine/">Plan a filling, capping and labeling line</a><a class="link" href="/products/filling-machines/">Compare upstream filling machines</a><a class="link" href="/products/labeling-machines/">Compare downstream labeling machines</a></div>
+</div></section>
+<section class="sec proc" id="manufacturing"><div class="wrap">
+<div class="head"><div class="rule"></div><h2>Our manufacturing and testing process</h2><p class="lede">Our work as a bottle capping machine manufacturer starts with your closure. Early sample review defines the head, feeder and change parts before production.</p></div>
+<ol class="steps" data-run><li class="step"><strong>Sample review:</strong> We assess the bottle, cap, product and output target.</li><li class="step"><strong>Configuration:</strong> We specify the model, feeding method and tooling.</li><li class="step"><strong>Drawing approval:</strong> You check dimensions and layout before manufacture.</li><li class="step"><strong>Machine test:</strong> The finished unit runs your samples, recorded in photos and video.</li><li class="step"><strong>Dispatch:</strong> Approved equipment leaves our factory in wooden cases.</li></ol>
+<div class="duo testrow"><div><p class="testcopy">You may attend testing in Wenzhou or join by video. Before then, agree the torque range, leak check, changeover and timed run. A factory visit or independent inspection can also verify our operation.</p><div class="links"><a class="link" href="/about/factory-quality/">See factory testing and quality checks</a><a class="link" href="/about/how-we-work/">Review the order and approval process</a></div></div><div class="testframe"><canvas data-scene="test" role="img" aria-label="A technician testing a capper with sample bottles"></canvas></div></div>
+<div class="block"><h3 class="h3big">Certificates, delivery and warranty</h3><ul class="certs"><li><strong>CE certification:</strong> Separate electromagnetic compatibility (EMC) and Low Voltage Directive certificates are listed for capping machines. Request documents covering your exact model. EMC addresses electrical interference; the Directive addresses electrical safety.</li><li><strong>Delivery:</strong> Stock machines dispatch within 7 days, subject to confirmed availability. Custom builds take 15 to 20 days, plus shipping.</li><li><strong>Warranty:</strong> The term is 12 months, and your proposal names its starting event. Written terms set out coverage, exclusions, wear parts and transit damage. Check how labor and shipping costs are handled.</li></ul><div class="links"><a class="link" href="/request-a-quote/?subject=certificates">Request certificates for your model</a><a class="link" href="/support/after-sales-service/">Read warranty and after-sales information</a><a class="link" href="/support/shipping-lead-times/">Check shipping and lead times</a></div></div>
+</div></section>
+<section class="sec"><div class="wrap">
+<div class="head"><div class="rule"></div><h2>Capping projects from three markets</h2><p class="lede">Closure type and line scope led to a different machine setup in each project.</p></div>
+<div class="projs3"><article class="proj"><canvas data-scene="p-usa" role="img" aria-label="Prototype animation of filling and capping perfume spray bottles"></canvas><div class="body"><h3>Perfume spray bottles, United States</h3><p><strong>Setup:</strong> A YTSP unit combined double-head gear pump filling, a swing-arm feeder and a three-claw capper. The MT-200B labeler included a transparent-label sensor.</p><p><strong>Client feedback:</strong> The case study reports that inconsistent torque and sprayer leaks were solved.</p><div class="links"><a class="link" href="/case-studies/perfume-spray-bottle-monoblock-usa/">View the perfume spray project</a></div></div></article><article class="proj"><canvas data-scene="p-my" role="img" aria-label="Prototype animation of press-on and screw capping three glass bottle shapes"></canvas><div class="body"><h3>Glass bottle line, Malaysia</h3><p><strong>Setup:</strong> Three bottle formats stood 21 to 28 cm tall, including a hexagonal design. The line used ZT4T-4G filling and separate machines for press-on and screw caps.</p><p><strong>Delivery result:</strong> Engineers installed and commissioned the complete line on site within two days.</p><div class="links"><a class="link" href="/case-studies/glass-bottle-filling-line-malaysia/">View the Malaysia bottle line</a></div></div></article><article class="proj"><canvas data-scene="p-au" role="img" aria-label="Prototype animation of capping aluminum bottles and packing a carton"></canvas><div class="body"><h3>Aluminum beverage bottles, Australia</h3><p><strong>Setup:</strong> A customized YTSP handled 60 ml and 100 ml bottles with four-head gear pump filling. The solution included double-head sealing and ZH-100 cartoning.</p><p><strong>Acceptance test:</strong> Live video showed ROPP capping, format changes and 50 to 60 bottles per minute. This was the project requirement, not a standard capper rating.</p><div class="links"><a class="link" href="/case-studies/beverage-filling-capping-boxing-australia/">View the Australian beverage project</a></div></div></article></div>
+</div></section>
+<section class="sec tint"><div class="wrap">
+<div class="faqgrid"><div class="head"><div class="rule"></div><h2>Questions buyers ask before choosing a capper</h2></div><div><div class="faq"><details open><summary><h3>Can one capping machine run two closure types?</h3></summary><p>Sometimes. The answer depends on how each closure is applied. Similar screw caps may share one head with change parts. Different actions, such as pressing and screwing, can call for separate units. Our Malaysia line used two machines. Submit both closures for a physical comparison before deciding.</p></details><details><summary><h3>Can one bottle capper handle different cap sizes?</h3></summary><p>Yes, within its design range. Check torque as well as diameter, because a cap may fit the head yet need more force. Trial the smallest and largest sizes. Record both settings and identify every part that operators need to exchange.</p></details><details><summary><h3>When is an automatic cap feeder worthwhile?</h3></summary><p>Consider a feeder when hand placement limits your output. Time an operator using real caps, then compare that rate with your target. Also review cap shape, refill access and floor space. Pumps and unusual closures need a feeding trial before approval.</p></details><details><summary><h3>How should capping speed be tested?</h3></summary><p>Capping speed should be tested with your bottles and caps during a continuous run. Count accepted packs only. Include a refill and format change if normal production involves them. Divide accepted bottles by total minutes to calculate the observed operating rate.</p></details><details><summary><h3>How tight should a bottle cap be?</h3></summary><p>A cap should meet the range set by its closure supplier and pass your leak test. Check it with the real bottle and product. Repeat the evaluation after changing the cap, liner, bottle or supplier, even when their dimensions appear identical.</p></details><details><summary><h3>What is the difference between a capper and a cap tightener?</h3></summary><p>A cap tightener secures a closure that is already on the bottle. A capper may also sort, feed and place it first. Product names vary between listings, so compare the stated feeding method and daily operator tasks before selecting equipment.</p></details><details><summary><h3>Is induction sealing the same as vacuum capping?</h3></summary><p>No. Vacuum capping removes air while closing a container, commonly a glass jar with a metal lid. Induction sealing uses an electromagnetic field to heat a foil liner. That liner bonds to the container mouth after the cap has been applied.</p></details><details><summary><h3>Are you a bottle capping machine manufacturer or a trading company?</h3></summary><p>We are a manufacturer in Wenzhou, China, with over ten years in packaging machinery. Our engineers work in the same building as the workshop. Buyers can verify this through a factory visit, an independent inspector or a live machine test.</p></details></div><div class="links"><a class="link" href="/support/faq/">Read more buyer questions</a></div></div></div>
+</div></section>
+<section class="sec"><div class="wrap">
+<div class="head"><div class="rule"></div><h2>Contact our team</h2></div>
+<p class="company"><strong>Wenzhou Jvan Machinery Co., Ltd.</strong></p>
+<ul class="contacts"><li><strong>Telephone and WhatsApp:</strong> +86-183-5875-6313</li><li><strong>Email:</strong> jvan@jvanpack.com</li><li><strong>Address:</strong> Room 707, RenHui Building, No. 995 Ouhai Avenue, Ouhai District, Wenzhou City 325000, Zhejiang Province, China</li></ul>
+<p class="lede">Our office follows China Standard Time (UTC+8).</p><div class="links"><a class="link" href="/contact/">See all contact options</a></div>
+</div></section>
+<section class="sec final" id="recommendation"><div class="wrap">
+<div class="head"><div class="rule"></div><h2>Get a capping recommendation for your bottle</h2><p class="lede">Four details are enough to begin an assessment. We will reply with a suggested setup and an estimated price.</p></div>
+<div class="ask"><div><h3>Essential details</h3><ol><li>Cap type and diameter</li><li>Bottle type and dimensions</li><li>Target bottles per hour</li><li>Clear cap and bottle photos</li></ol></div><div><h3>Additional details, now or later</h3><ul><li>Torque range and liner specification</li><li>Product and filling temperature</li><li>Existing filler, labeler and conveyor</li><li>Voltage, phase and air supply</li><li>Available floor space</li><li>Physical samples for machine testing</li></ul></div></div>
+<div class="next"><h3>What happens next</h3><ol><li><strong>Submit the essentials:</strong> Our team requests any missing information.</li><li><strong>Review the proposal:</strong> Assess the suggested configuration and estimated price.</li><li><strong>Approve the order:</strong> Receive a formal quotation and check drawings before manufacture.</li></ol></div>
+<div class="cta-row"><a class="btn btn-p" href="/request-a-quote/">Send Your Cap and Bottle Details</a><a class="btn btn-l" href="https://wa.me/8618358756313" rel="noopener">Message us on WhatsApp: +86-183-5875-6313</a></div>
+<p class="micro">Photos support the first review. Physical samples support the final machine test.</p>
+</div></section>
+</main>
+<footer><div class="wrap">
+<div class="fgrid">
+<div><a class="logo" href="/" style="margin-bottom:13px"><span class="mark"></span><b style="color:#fff">JVAN PACK</b></a>
+<p style="max-width:34ch">Filling, capping, labeling and packing machinery. Built around your container, tested with your product.</p></div>
+<div><h4>Products</h4><ul>
+<li><a href="/products/filling-machines/">Filling machines</a></li>
+<li><a href="/products/capping-machines/">Capping machines</a></li>
+<li><a href="/products/labeling-machines/">Labeling machines</a></li>
+<li><a href="/products/tube-filling-sealing-machines/">Tube filling &amp; sealing</a></li>
+<li><a href="/products/sealing-machines/">Sealing machines</a></li>
+<li><a href="/products/packaging-machines/">Packaging machines</a></li>
+<li><a href="/products/line-equipment/">Line equipment</a></li></ul></div>
+<div><h4>Solutions</h4><ul>
+<li><a href="/solutions/food-beverage-packaging/">Food &amp; beverage</a></li>
+<li><a href="/solutions/cosmetics-personal-care-packaging/">Cosmetics &amp; personal care</a></li>
+<li><a href="/solutions/pharmaceutical-packaging/">Pharmaceutical packaging</a></li>
+<li><a href="/solutions/chemical-household-packaging/">Chemical &amp; household</a></li>
+<li><a href="/line-systems/">Complete lines</a></li></ul></div>
+<div><h4>Company &amp; support</h4><ul>
+<li><a href="/about/">About us</a></li>
+<li><a href="/about/factory-quality/">Factory &amp; quality</a></li>
+<li><a href="/about/how-we-work/">How we work</a></li>
+<li><a href="/about/global-network/">Global network</a></li>
+<li><a href="/case-studies/">Case studies</a></li>
+<li><a href="/news/">News</a></li>
+<li><a href="/support/after-sales-service/">After-sales service</a></li>
+<li><a href="/products/line-equipment/spare-parts/">Spare parts</a></li>
+<li><a href="/support/faq/">FAQ</a></li>
+<li><a href="/contact/">Contact</a></li></ul></div>
+</div>
+<div class="fbot"><span>© <span id="yr">2026</span> Wenzhou Jvan Machinery Co., Ltd.</span>
+<span class="sp">
+<a href="/sitemap/">Sitemap</a>
+<a href="/privacy-policy/">Privacy policy</a>
+<a href="https://www.facebook.com/jvanpack" rel="noopener">Facebook</a>
+<a href="https://www.youtube.com/@jvanpack" rel="noopener">YouTube</a>
+</span></div>
+</div></footer>
+<button type="button" class="motion-toggle" id="motion-toggle">Pause animations</button>
+<script>
+(function(){
+'use strict';
+var C={navy:'#16305C',deep:'#0E1F3D',line:'#2A4778',orange:'#EC5F1A',steel:'#F4F6F9',steel2:'#E2E7ED',slate:'#58637A',
+water:'#3E9BEF',juice:'#F6B63C',honey:'#E8961C',cream:'#EFD9B4',powder:'#C08B57',grain:'#D9B865',green:'#2FB37A',oil:'#B7C94A',perf:'#E58FB5',dark:'#3C4A63'};
+var MONO='"IBM Plex Mono",ui-monospace,monospace';
+function cl(v){return v<0?0:v>1?1:v}
+function ease(x){x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2}
+function seg(p,a,b){return cl((p-a)/(b-a))}
+function rnd(i){var s=Math.sin(i*127.1+11.7)*43758.5453;return s-Math.floor(s)}
+function mod(a,n){return((a%n)+n)%n}
+
+/* ---------- drawing parts ---------- */
+function rr(c,x,y,w,h,r,fill,stroke,lw){
+  r=Math.min(r,w/2,h/2);c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath();
+  if(fill){c.fillStyle=fill;c.fill()} if(stroke){c.strokeStyle=stroke;c.lineWidth=lw||1.5;c.stroke()}
+}
+function metal(c,x,y,w,h,r,vertical){
+  var g=vertical?c.createLinearGradient(0,y,0,y+h):c.createLinearGradient(x,0,x+w,0);
+  g.addColorStop(0,'#AAB6C8');g.addColorStop(.28,'#F7F9FC');g.addColorStop(.62,'#C3CDDB');g.addColorStop(1,'#8794AA');
+  rr(c,x,y,w,h,r==null?4:r,g,'#6F7D95',1);
+}
+function dot(c,x,y,r,f){c.beginPath();c.arc(x,y,r,0,7);c.fillStyle=f;c.fill()}
+function ln(c,x1,y1,x2,y2,col,w){c.beginPath();c.moveTo(x1,y1);c.lineTo(x2,y2);c.strokeStyle=col;c.lineWidth=w||2;c.lineCap='round';c.stroke()}
+function txt(c,s,x,y,col,size,align,weight){c.fillStyle=col;c.font=(weight||500)+' '+(size||12)+'px '+MONO;c.textAlign=align||'center';c.textBaseline='middle';c.fillText(s,x,y)}
+function bg(c,w,h,dark,flat){
+  c.fillStyle=dark?C.deep:'#EEF2F7';c.fillRect(0,0,w,h);
+  if(flat)return;
+  c.strokeStyle=dark?'rgba(120,155,215,.10)':'rgba(22,48,92,.055)';c.lineWidth=1;c.beginPath();
+  for(var x=.5;x<w;x+=24){c.moveTo(x,0);c.lineTo(x,h)} for(var y=.5;y<h;y+=24){c.moveTo(0,y);c.lineTo(w,y)} c.stroke();
+}
+function belt(c,x,y,w,off){
+  rr(c,x,y,w,18,9,'#2B3648','#5C6B85',1.5);
+  c.save();c.beginPath();c.rect(x+8,y+2,w-16,6);c.clip();
+  for(var i=-30+mod(off,26);i<w;i+=26){c.fillStyle='#5D6C86';c.fillRect(x+i,y+3,13,4)}
+  c.restore();
+  for(var k=x+10;k<=x+w-9;k+=(w-20)/Math.max(1,Math.round(w/70))){
+    dot(c,k,y+11,5,'#97A5BC');var a=off/6;ln(c,k,y+11,k+Math.cos(a)*4.4,y+11+Math.sin(a)*4.4,'#33405A',1.5);
+  }
+}
+function gear(c,x,y,r,n,a,fill){
+  c.beginPath();
+  for(var i=0;i<n*4;i++){var t=a+i*Math.PI*2/(n*4),rad=(i%4<2)?r:r-7;var px=x+Math.cos(t)*rad,py=y+Math.sin(t)*rad;i?c.lineTo(px,py):c.moveTo(px,py)}
+  c.closePath();c.fillStyle=fill;c.fill();c.strokeStyle='#44536E';c.lineWidth=1.5;c.stroke();
+  dot(c,x,y,r*.28,'#44536E');ln(c,x,y,x+Math.cos(a)*r*.55,y+Math.sin(a)*r*.55,'#44536E',3);
+}
+/* container outline; x = centre, b = base */
+function shape(c,type,x,b,w,h){
+  var l=x-w/2,r=x+w/2,t=b-h;c.beginPath();
+  if(type==='bottle'||type==='alu'||type==='perfume'||type==='rollon'){
+    var nw=w*(type==='perfume'?.34:type==='rollon'?.6:.38),sh=h*(type==='alu'?.3:.22),nk=h*(type==='perfume'?.1:.12);
+    c.moveTo(l,b-5);c.lineTo(l,t+nk+sh);c.quadraticCurveTo(l,t+nk+sh*.3,x-nw/2,t+nk);c.lineTo(x-nw/2,t);c.lineTo(x+nw/2,t);c.lineTo(x+nw/2,t+nk);
+    c.quadraticCurveTo(r,t+nk+sh*.3,r,t+nk+sh);c.lineTo(r,b-5);c.quadraticCurveTo(r,b,r-5,b);c.lineTo(l+5,b);c.quadraticCurveTo(l,b,l,b-5);
+  }else if(type==='hex'){
+    c.moveTo(l+w*.14,b);c.lineTo(l,b-h*.3);c.lineTo(l+w*.14,b-h*.62);c.lineTo(x-w*.18,t+h*.14);c.lineTo(x-w*.18,t);c.lineTo(x+w*.18,t);c.lineTo(x+w*.18,t+h*.14);c.lineTo(r-w*.14,b-h*.62);c.lineTo(r,b-h*.3);c.lineTo(r-w*.14,b);
+  }else if(type==='jar'){
+    c.moveTo(l,b-8);c.lineTo(l,t+h*.2);c.quadraticCurveTo(l,t+h*.1,l+w*.1,t+h*.08);c.lineTo(l+w*.1,t);c.lineTo(r-w*.1,t);c.lineTo(r-w*.1,t+h*.08);c.quadraticCurveTo(r,t+h*.1,r,t+h*.2);c.lineTo(r,b-8);c.quadraticCurveTo(r,b,r-8,b);c.lineTo(l+8,b);c.quadraticCurveTo(l,b,l,b-8);
+  }else if(type==='jerry'){
+    c.moveTo(l,b-8);c.lineTo(l,t+h*.2);c.lineTo(l+w*.2,t+h*.08);c.lineTo(l+w*.2,t);c.lineTo(l+w*.46,t);c.lineTo(l+w*.46,t+h*.08);c.lineTo(r-8,t+h*.08);c.quadraticCurveTo(r,t+h*.08,r,t+h*.18);c.lineTo(r,b-8);c.quadraticCurveTo(r,b,r-8,b);c.lineTo(l+8,b);c.quadraticCurveTo(l,b,l,b-8);
+  }else{ /* can, pouch */
+    c.moveTo(l,b-3);c.lineTo(l,t);c.lineTo(r,t);c.lineTo(r,b-3);c.quadraticCurveTo(r,b,r-3,b);c.lineTo(l+3,b);c.quadraticCurveTo(l,b,l,b-3);
+  }
+  c.closePath();
+}
+function neckW(type,w){return w*(type==='perfume'?.34:type==='rollon'?.6:type==='jar'?.8:type==='can'||type==='pouch'?1:type==='jerry'?.26:type==='hex'?.36:.38)}
+function neckX(type,x,w){return type==='jerry'?x-w*.17:x}
+/* o: fill 0..1, color, kind liquid|paste|powder|grain, cap 0..1, capColor, label 0..1, dark */
+function vessel(c,type,x,b,w,h,o){
+  o=o||{};var l=x-w/2,t=b-h;
+  c.save();shape(c,type,x,b,w,h);
+  c.fillStyle=type==='alu'?'#C9D2DE':type==='can'?'#D5DCE6':(o.dark?'rgba(205,226,255,.14)':'rgba(255,255,255,.85)');c.fill();c.clip();
+  var f=cl(o.fill||0);
+  if(f>0&&type!=='alu'){
+    var fh=h*.76*f,fy=b-fh;c.fillStyle=o.color||C.water;
+    if(o.kind==='grain'){for(var i=0;i<f*150;i++){var gy=b-3-rnd(i*3)*fh;dot(c,l+rnd(i*7)*w,gy,2.4,i%3?o.color:'#B99342')}c.globalAlpha=.55;c.fillRect(l,fy+4,w,fh)}
+    else if(o.kind==='powder'){c.beginPath();c.moveTo(l,b);c.lineTo(l,fy+4);c.quadraticCurveTo(x,fy-7,l+w,fy+4);c.lineTo(l+w,b);c.fill();for(var j=0;j<f*40;j++)dot(c,l+rnd(j)*w,b-rnd(j+9)*fh,1.1,'rgba(90,55,25,.35)')}
+    else{c.beginPath();c.moveTo(l,b);c.lineTo(l,fy);var amp=o.kind==='paste'?3.5:2;for(var s=0;s<=10;s++){c.lineTo(l+w*s/10,fy+Math.sin(s*.9+(o.t||0)*(o.kind==='paste'?2:7))*amp*(f<1?1:.15))}c.lineTo(l+w,b);c.fill()}
+    c.globalAlpha=1;
+  }
+  c.fillStyle='rgba(255,255,255,.38)';c.fillRect(l+w*.12,t,w*.09,h);
+  if(o.label>0){var lh=h*.28,ly=b-h*.46;c.fillStyle=o.labelColor||C.navy;c.fillRect(l,ly,w*cl(o.label),lh);c.fillStyle=C.orange;c.fillRect(l,ly+lh*.62,w*cl(o.label),lh*.14)}
+  c.restore();
+  shape(c,type,x,b,w,h);c.strokeStyle=o.dark?'#9DBBE6':'#6C7C99';c.lineWidth=1.6;c.stroke();
+  if(type==='can'){ln(c,l,t+6,l+w,t+6,'#8995AA',1.2);ln(c,l,b-7,l+w,b-7,'#8995AA',1.2)}
+  if(o.cap>0){
+    var cw=neckW(type,w)+6,ch=type==='can'?7:type==='jar'?13:15,off=(1-cl(o.cap))*46;
+    var nx=neckX(type,x,w);
+    rr(c,nx-cw/2,t-ch+4-off,cw,ch,3,o.capColor||C.orange,'#8E3A10',1);
+    if(type!=='can')for(var q=1;q<4;q++)ln(c,nx-cw/2+cw*q/4,t-ch+7-off,nx-cw/2+cw*q/4,t+1-off,'rgba(0,0,0,.25)',1);
+  }
+}
+function stream(c,x,y1,y2,color,kind,t){
+  if(y2<=y1)return;
+  if(kind==='powder'||kind==='grain'){
+    var n=kind==='grain'?20:34;for(var i=0;i<n;i++){var p=mod(t*(1.7+rnd(i)*.5)+rnd(i*5),1);var y=y1+(y2-y1)*p*p;dot(c,x+(rnd(i*9)-.5)*(5+p*12),y,kind==='grain'?2.5:1.5,i%3?color:'#9C7236')}
+    return;
+  }
+  var w=kind==='paste'?10:6;c.strokeStyle=color;c.lineWidth=w;c.lineCap='round';c.beginPath();c.moveTo(x,y1);
+  for(var k=1;k<=8;k++){var yy=y1+(y2-y1)*k/8;c.lineTo(x+Math.sin(t*(kind==='paste'?5:19)+k*1.4)*(kind==='paste'?1.6:.7),yy)}c.stroke();
+  ln(c,x-w*.18,y1+3,x-w*.18,y2-3,'rgba(255,255,255,.45)',1.4);
+}
+function nozzle(c,x,y,len){metal(c,x-6,y-len,12,len,2);rr(c,x-9,y-6,18,8,2,C.dark);dot(c,x,y-len,4,C.orange)}
+function hopper(c,x,y,w,h,color,level,t){
+  c.beginPath();c.moveTo(x-w/2,y);c.lineTo(x+w/2,y);c.lineTo(x+w/2,y+h*.6);c.lineTo(x+11,y+h);c.lineTo(x-11,y+h);c.lineTo(x-w/2,y+h*.6);c.closePath();
+  c.fillStyle='#D7DEE9';c.fill();c.save();c.clip();var ly=y+h*(1-level);c.fillStyle=color;c.beginPath();c.moveTo(x-w/2,y+h);
+  for(var i=0;i<=10;i++)c.lineTo(x-w/2+w*i/10,ly+Math.sin(i+t*3)*2.5);c.lineTo(x+w/2,y+h);c.fill();
+  c.fillStyle='rgba(255,255,255,.35)';c.fillRect(x-w/2+8,y,9,h);c.restore();c.strokeStyle='#6F7D95';c.lineWidth=1.6;c.stroke();metal(c,x-w/2-4,y-7,w+8,9,2,true);
+}
+function auger(c,x,y1,y2,w,t){
+  ln(c,x,y1,x,y2,'#55627A',5);var n=Math.round((y2-y1)/13);
+  for(var i=-1;i<n;i++){var y=y1+(i+mod(t*2.4,1))*13;if(y<y1-3||y>y2-6)continue;c.beginPath();c.ellipse(x,y+5,w/2,4.5,-.28,0,7);c.fillStyle='rgba(225,232,242,.92)';c.fill();c.strokeStyle='#5E6C86';c.lineWidth=1.2;c.stroke()}
+}
+function hand(c,x,y,flip){c.save();c.translate(x,y);if(flip)c.scale(-1,1);rr(c,-34,-8,28,18,8,'#E3A877','#A96F46',1.2);rr(c,-12,-9,22,7,3.5,'#E3A877','#A96F46',1);rr(c,-12,4,20,7,3.5,'#E3A877','#A96F46',1);rr(c,-52,-10,20,22,4,C.navy);c.restore()}
+function floor(c,w,y,dark){ln(c,0,y,w,y,dark?'#34558C':'#C3CDDC',2)}
+/* ---------- scenes ---------- */
+var S={};
+function add(name,w,h,draw,still){S[name]={w:w,h:h,draw:draw,still:still==null?1.7:still}}
+/* ---------- capping parts ---------- */
+C.gold='#D9A93B';C.lotion='#E58FB5';C.spray='#3FB6A0';
+var LIQ={screw:{v:'bottle',w:54,h:104,color:C.water,cap:C.orange},
+  pump:{v:'bottle',w:62,h:98,color:C.lotion,cap:C.navy},
+  trigger:{v:'bottle',w:62,h:102,color:C.spray,cap:C.orange},
+  press:{v:'bottle',w:54,h:104,color:C.juice,cap:'#5B7FC4'},
+  lug:{v:'jar',w:76,h:82,color:C.honey,cap:C.gold}};
+function arrow(c,x1,y1,x2,y2,col,w){var a=Math.atan2(y2-y1,x2-x1);ln(c,x1,y1,x2,y2,col,w||3);ln(c,x2,y2,x2-Math.cos(a-.55)*8,y2-Math.sin(a-.55)*8,col,w||3);ln(c,x2,y2,x2-Math.cos(a+.55)*8,y2-Math.sin(a+.55)*8,col,w||3)}
+function tick(c,x,y,r,col){dot(c,x,y,r,col||C.green);ln(c,x-r*.48,y,x-r*.1,y+r*.38,'#fff',r*.2);ln(c,x-r*.1,y+r*.38,x+r*.52,y-r*.36,'#fff',r*.2)}
+function cross(c,x,y,r){dot(c,x,y,r,'#D94332');ln(c,x-r*.4,y-r*.4,x+r*.4,y+r*.4,'#fff',r*.2);ln(c,x+r*.4,y-r*.4,x-r*.4,y+r*.4,'#fff',r*.2)}
+function ridges(c,x,y,w,h,phase){c.save();c.beginPath();c.rect(x,y,w,h);c.clip();for(var i=-1;i<w/6+1;i++){var rx=x+mod(i*6+phase,w+6)-3;ln(c,rx,y+2,rx,y+h-2,'rgba(0,0,0,.28)',1.4)}c.restore()}
+/* closure drawn so that its lower edge sits at y (the neck top). nw = neck width. tube = dip tube length */
+function closure(c,kind,x,y,nw,o){
+  o=o||{};var col=o.color||C.orange,w=nw+8,ph=o.phase||0;
+  if(kind==='screw'){rr(c,x-w/2,y-13,w,17,3,col,'#7C3410',1);ridges(c,x-w/2,y-13,w,17,ph);rr(c,x-w/2+3,y-15,w-6,4,2,col)}
+  else if(kind==='press'){c.beginPath();c.moveTo(x-w/2,y+5);c.lineTo(x-w/2,y-6);c.quadraticCurveTo(x,y-22,x+w/2,y-6);c.lineTo(x+w/2,y+5);c.closePath();c.fillStyle=col;c.fill();c.strokeStyle='#2F4A7A';c.lineWidth=1.2;c.stroke();ln(c,x-w/2+4,y-6,x-w*.1,y-12,'rgba(255,255,255,.55)',2)}
+  else if(kind==='lug'){var lw=nw+10;rr(c,x-lw/2,y-9,lw,13,4,col,'#8A6A1C',1.2);for(var i=0;i<4;i++){var tx=x-lw/2+mod(i*lw/4+ph*1.4,lw-8);rr(c,tx,y+2,8,5,2,'#B88A24')}ln(c,x-lw/2+6,y-5,x+lw/2-6,y-5,'rgba(255,255,255,.6)',2)}
+  else if(kind==='cork'){rr(c,x-nw/2+1,y-14,nw-2,22,4,'#C99B62','#8A6234',1)}
+  else{
+    if(o.tube>0){ln(c,x,y,x+(o.bend||5),y+o.tube,o.dark?'#E9F1FF':'#4A5873',3)}
+    rr(c,x-w/2,y-11,w,15,3,col,'#0B1830',1);ridges(c,x-w/2,y-11,w,15,ph);
+    if(kind==='pump'){metal(c,x-4,y-27,8,17,2);rr(c,x-13,y-39,26,13,4,col,'#0B1830',1);rr(c,x+10,y-37,22,6,3,col,'#0B1830',1)}
+    else{c.beginPath();c.moveTo(x-8,y-11);c.lineTo(x-10,y-30);c.lineTo(x-17,y-34);c.lineTo(x-14,y-45);c.lineTo(x+26,y-43);c.lineTo(x+30,y-34);c.lineTo(x+9,y-30);c.lineTo(x+7,y-11);c.closePath();c.fillStyle=col;c.fill();c.strokeStyle='#0B1830';c.lineWidth=1;c.stroke();rr(c,x+28,y-42,8,9,2,C.dark);
+      c.beginPath();c.moveTo(x+10,y-30);c.quadraticCurveTo(x+26,y-24,x+21,y-8);c.strokeStyle=C.dark;c.lineWidth=4;c.stroke()}
+  }
+}
+/* tools */
+function chuck(c,x,y,w,top,spin){metal(c,x-6,top,12,Math.max(2,y-30-top),2);metal(c,x-w/2-6,y-32,w+12,22,5,true);rr(c,x-w/2-5,y-12,9,18,2,C.dark);rr(c,x+w/2-4,y-12,9,18,2,C.dark);ridges(c,x-w/2-6,y-32,w+12,22,spin)}
+function wheel(c,x,y,r,a){dot(c,x,y,r,'#27334A');dot(c,x,y,r*.66,'#56657F');for(var i=0;i<4;i++)ln(c,x,y,x+Math.cos(a+i*1.571)*r*.62,y+Math.sin(a+i*1.571)*r*.62,'#C9D3E3',1.6);dot(c,x,y,r*.18,C.orange)}
+function spindles(c,x,y,nw,close,a,r){r=r||13;var gap=nw/2+4+r+(1-close)*30;wheel(c,x-gap,y,r,a);wheel(c,x+gap,y,r,-a);ln(c,x-gap-r,y,x-gap-r-26,y,'#6F7D95',6);ln(c,x+gap+r,y,x+gap+r+26,y,'#6F7D95',6)}
+function presser(c,x,y,w,top){metal(c,x-5,top,10,Math.max(2,y-14-top),2);metal(c,x-w/2-6,y-16,w+12,14,4,true);rr(c,x-w/2-4,y-4,w+8,5,2,C.dark)}
+function bell(c,x,y,w,h,top,t,pull){
+  metal(c,x-5,top,10,Math.max(2,y-h-top),2);
+  c.beginPath();c.moveTo(x-w/2,y);c.lineTo(x-w/2,y-h+16);c.quadraticCurveTo(x-w/2,y-h,x-w/2+16,y-h);c.lineTo(x+w/2-16,y-h);c.quadraticCurveTo(x+w/2,y-h,x+w/2,y-h+16);c.lineTo(x+w/2,y);
+  c.fillStyle='rgba(150,195,255,.20)';c.fill();c.strokeStyle='#8FB4EA';c.lineWidth=2.5;c.stroke();rr(c,x-w/2-4,y-3,w+8,7,3,C.dark);
+  if(pull>0&&pull<1)for(var i=0;i<12;i++){var q=mod(t*1.3+i/12,1);var sx=x+(rnd(i)-.5)*w*.75,sy=y-8-rnd(i+4)*h*.35;dot(c,sx+(x-sx)*q,sy+(y-h-14-sy)*q,2.2*(1-q*.5),'#BFE0FF')}
+}
+/* one full closure action. p = 0..1 : 0-.4 place, .4-.85 close, .85-1 release */
+function action(c,kind,x,base,k,p,t,o){
+  o=o||{};var L=LIQ[kind],w=L.w*k,h=L.h*k,topY=base-h,nw=neckW(L.v,w);
+  var place=ease(seg(p,.02,.36)),close=seg(p,.42,.82),down=Math.min(ease(seg(p,.28,.46)),1-ease(seg(p,.86,1)));
+  vessel(c,L.v,x,base,w,h,{fill:.9,color:L.color,kind:kind==='lug'?'paste':'liquid',dark:o.dark,t:t});
+  var lift=(1-place)*(o.lift||66),spinning=p>.42&&p<.82,ph=spinning?t*70:0;
+  var cy=topY-lift;
+  if(kind==='screw'||kind==='lug')cy=topY-lift-(1-close)*5;
+  if(kind==='press')cy=topY-lift-(1-seg(p,.46,.62))*9;
+  var tube=(kind==='pump'||kind==='trigger')?h*.82:0;
+  if(p>0)closure(c,kind,x,cy,nw,{color:L.cap,phase:ph,tube:tube,dark:false,bend:7});
+  var top=o.top==null?topY-150:o.top;
+  if(kind==='screw'){var hy=cy-12-(1-down)*34;if(p>.2)chuck(c,x,hy,nw+10,top,ph)}
+  else if(kind==='pump'||kind==='trigger'){spindles(c,x,cy-3,nw,down,spinning?t*14:0,13*Math.max(.9,k))}
+  else if(kind==='press'){var py=cy-13-(1-seg(p,.38,.5))*30-ease(seg(p,.74,.92))*30;if(p>.2)presser(c,x,py,nw+14,top);if(p>.6&&p<.72){var f=seg(p,.6,.72);c.globalAlpha=1-f;for(var s=-1;s<2;s+=2){ln(c,x+s*(nw/2+8+f*14),topY,x+s*(nw/2+16+f*20),topY-5,C.orange,3)}c.globalAlpha=1}}
+  else{var bd=Math.min(ease(seg(p,.28,.46)),1-ease(seg(p,.86,1)));var bh=62*k,by=topY+7-(1-bd)*96;if(p>.2)bell(c,x,by,w*.98,bh,top,t,seg(p,.46,.8))}
+  return {top:topY,nw:nw,spinning:spinning};
+}
+function scene(kind,w,h,base,k){return function(c,t){bg(c,w,h);floor(c,w,base+12);var T=4.2,p=mod(t,T)/T;rr(c,w/2-66,base,132,12,3,'#8795AB');action(c,kind,w/2,base,k,p,t,{top:-10,lift:46});
+  if(p>.84){c.globalAlpha=seg(p,.84,.9);tick(c,w-34,34,14);c.globalAlpha=1}}}
+
+/* ---------- hero: capping line, five closures ---------- */
+var KINDS=['screw','pump','trigger','press','lug'];
+add('hero',640,420,function(c,t,o){
+  var kind=KINDS[o.variant||0],L=LIQ[kind],T=3.2,p=mod(t,T)/T,mv=p<.26,m=mv?ease(p/.26):1,wp=mv?0:(p-.26)/.74,idx=Math.floor(t/T);
+  var xs=function(i){return 82+i*158},base=336,k=1.04,h=L.h*k,w=L.w*k,topY=base-h,nw=neckW(L.v,w);
+  bg(c,640,420,true);floor(c,640,390,true);
+  var z=1+.13*(mv?0:Math.min(ease(seg(wp,0,.3)),1-ease(seg(wp,.72,1))));
+  c.save();c.translate(398,230);c.scale(z,z);c.translate(-398,-230);
+  metal(c,14,40,612,16,4,true);metal(c,28,56,10,334,2);metal(c,602,56,10,334,2);
+  belt(c,20,base,600,(idx+m)*158);metal(c,60,base+18,12,40,2);metal(c,560,base+18,12,40,2);
+  /* feeder bowl and chute */
+  var fy=112;c.beginPath();c.moveTo(52,fy-34);c.lineTo(158,fy-34);c.lineTo(136,fy+12);c.lineTo(74,fy+12);c.closePath();c.fillStyle='#C3CDDB';c.fill();c.strokeStyle='#6F7D95';c.lineWidth=1.5;c.stroke();metal(c,88,fy+12,34,14,3);metal(c,98,56,8,22,1);
+  for(var i=0;i<9;i++){var a=t*2.2+i*.7;rr(c,105+Math.cos(a)*36-6,fy-30+Math.sin(a)*7-4+(i%3)*5,13,8,2,L.cap)}
+  ln(c,140,fy-6,206,topY-72,'#8FA3C4',5);
+  for(var j=0;j<3;j++){var q=mod((mv?0:wp)*.5+j/3,1);rr(c,140+66*q-6,fy-12+(topY-66-fy)*q-4,12,8,2,L.cap)}
+  /* containers */
+  for(var n=0;n<5;n++){
+    var x=xs(n-1+m),st=mv?n-1:n;
+    if(!mv&&(n===1||n===2))continue;
+    var has=mv?(n>=2):(n>=3);
+    vessel(c,L.v,x,base,w,h,{fill:.9,color:L.color,kind:kind==='lug'?'paste':'liquid',dark:true,t:t});
+    if(has)closure(c,kind,x,topY,nw,{color:L.cap,tube:(kind==='pump'||kind==='trigger')?h*.82:0,bend:7});
+  }
+  if(!mv){
+    /* station 2: closure placing */
+    var x2=xs(1),pl=ease(seg(wp,.08,.6));
+    vessel(c,L.v,x2,base,w,h,{fill:.9,color:L.color,kind:kind==='lug'?'paste':'liquid',dark:true,t:t});
+    var cy=topY-(1-pl)*66;closure(c,kind,x2,cy,nw,{color:L.cap,tube:(kind==='pump'||kind==='trigger')?h*.82:0,bend:7});
+    var ay=cy-((kind==='pump'||kind==='trigger')?58:26)-ease(seg(wp,.66,.9))*40;
+    metal(c,x2-4,56,8,Math.max(3,ay-56),1);metal(c,x2-18,ay-4,36,10,3,true);if(wp<.64){ln(c,x2-15,ay+6,x2-nw/2-5,ay+20,C.orange,4);ln(c,x2+15,ay+6,x2+nw/2+5,ay+20,C.orange,4)}
+    /* station 3: closing */
+    action(c,kind,xs(2),base,k,.34+.66*wp,t,{dark:true,top:56,lift:0});
+  }else{metal(c,xs(1)-4,56,8,34,1);metal(c,xs(1)-18,88,36,10,3,true);
+    if(kind!=='pump'&&kind!=='trigger'){metal(c,xs(2)-5,56,10,40,1);metal(c,xs(2)-24,94,48,16,4,true)}else spindles(c,xs(2),topY-3,nw,0,0,13)}
+  /* station 4: check */
+  var cx=xs(3),on=!mv&&wp>.35;metal(c,cx-3,56,6,24,1);rr(c,cx-34,80,68,44,6,'#0B1830','#36588F',1.4);
+  if(on){var sw=seg(wp,.35,.72);ln(c,cx-26,102,cx-26+52*sw,102,'#4B79C4',3);if(sw>=1)tick(c,cx,102,13);
+    c.globalAlpha=.55*(1-sw);c.beginPath();c.moveTo(cx,124);c.lineTo(cx-28,topY-6);c.lineTo(cx+28,topY-6);c.closePath();c.fillStyle='#6FB1FF';c.fill();c.globalAlpha=1}
+  c.restore();
+  c.fillStyle=C.deep;c.fillRect(0,391,640,29);ln(c,0,391,640,391,'#2A4778',1);
+  var big=(o.cw&&o.cw<460);
+  ['Infeed','Placing','Capping','Check'].forEach(function(s,i){var lit=!mv&&(i===1&&wp>.05&&wp<.66||i===2&&wp>.1&&wp<.86||i===3&&wp>.35);var lx=398+(xs(i)-398)*z;txt(c,s,lx,408,lit?C.orange:'#8DA3C8',big?22:13)});
+},2.4);
+
+/* ---------- seven selection steps ---------- */
+function stepBg(c){bg(c,560,400,true);floor(c,560,352,true)}
+add('w1',560,400,function(c,t){stepBg(c);var n=Math.floor(mod(t*1.1,5)),names=['screw','pump','trigger','press-on','lug'];
+  KINDS.forEach(function(k,i){var x=66+i*107,on=i===n;rr(c,x-46,150,92,160,8,on?'rgba(236,95,26,.14)':'rgba(255,255,255,.04)',on?C.orange:'#2A4778',2);c.save();c.translate(x-(k==='pump'||k==='trigger'?8:0),248);c.scale(1.5,1.5);closure(c,k,0,0,40,{color:LIQ[k].cap,tube:k==='pump'||k==='trigger'?32:0,dark:true,phase:on?t*30:0});c.restore();txt(c,names[i],x,332,on?'#fff':'#8DA3C8',14)});
+  var sx=66+n*107;c.beginPath();c.moveTo(sx,66);c.lineTo(sx-34,146);c.lineTo(sx+34,146);c.closePath();c.fillStyle='rgba(111,177,255,.22)';c.fill();rr(c,sx-26,40,52,28,6,'#C3CDDB','#6F7D95');dot(c,sx,54,7,C.navy)},.4);
+add('w2',560,400,function(c,t){stepBg(c);var p=mod(t,4.6)/4.6,j=ease(seg(p,.05,.32)),jh=ease(seg(p,.36,.58)),peel=ease(seg(p,.62,.86));
+  rr(c,190,150,180,96,10,C.orange,'#7C3410',2);ridges(c,190,150,180,96,0);rr(c,206,138,148,16,6,C.orange,'#7C3410',1);
+  var gap=(1-j)*52;metal(c,120-gap,284,320+gap*2,18,3,true);metal(c,170-gap,150,18,140,3);metal(c,372+gap,150,18,140,3);
+  if(j>.9){arrow(c,262,322,192,322,'#fff');arrow(c,298,322,368,322,'#fff');txt(c,'diameter',280,342,'#fff',15)}
+  if(jh>0){var hh=108*jh;arrow(c,440,246-hh/2+((108-hh)/2)*0,440,246-hh+6,'#6FB1FF');ln(c,440,246-hh+6,440,246,'#6FB1FF',3);txt(c,'height',486,196,'#6FB1FF',15)}
+  c.save();c.translate(280,250+peel*34);c.beginPath();c.ellipse(0,0,82,10,0,0,7);c.fillStyle='#F4F6F9';c.globalAlpha=peel;c.fill();c.globalAlpha=1;c.restore();if(peel>.7)txt(c,'liner',130,286,'#fff',15);
+  txt(c,'material',100,100,'#8DA3C8',15);ln(c,138,108,196,152,'#4B79C4',2)},3.9);
+function dial(c,x,y,r,v,lo,hi){
+  c.lineCap='butt';c.beginPath();c.arc(x,y,r,Math.PI*.8,Math.PI*2.2);c.strokeStyle='#27406C';c.lineWidth=22;c.stroke();
+  if(lo!=null){c.beginPath();c.arc(x,y,r,Math.PI*(.8+1.4*lo),Math.PI*(.8+1.4*hi));c.strokeStyle=C.green;c.stroke()}
+  for(var i=0;i<=10;i++){var a=Math.PI*(.8+.14*i);ln(c,x+Math.cos(a)*(r-20),y+Math.sin(a)*(r-20),x+Math.cos(a)*(r-28),y+Math.sin(a)*(r-28),'#8DA3C8',2)}
+  var an=Math.PI*(.8+1.4*cl(v));ln(c,x,y,x+Math.cos(an)*(r-16),y+Math.sin(an)*(r-16),C.orange,6);dot(c,x,y,12,'#C3CDDB');dot(c,x,y,5,C.navy)}
+add('w3',560,400,function(c,t){stepBg(c);var p=mod(t,4)/4,v=ease(seg(p,.08,.6))*.66+(p>.6&&p<.9?Math.sin(t*20)*.006:0);
+  dial(c,370,214,112,v,.54,.78);txt(c,'supplier range',370,330,C.green,15);
+  vessel(c,'bottle',130,352,96,190,{fill:.8,color:C.water,dark:true,t:t});closure(c,'screw',130,162,neckW('bottle',96),{phase:p<.6?t*60:0});
+  c.beginPath();c.arc(130,150,50,Math.PI*1.1,Math.PI*1.1+Math.PI*1.2*seg(p,.08,.6));c.strokeStyle='#fff';c.lineWidth=3;c.stroke();var e=Math.PI*1.1+Math.PI*1.2*seg(p,.08,.6);arrow(c,130+Math.cos(e-.2)*50,150+Math.sin(e-.2)*50,130+Math.cos(e)*50,150+Math.sin(e)*50,'#fff')},3);
+add('w4',560,400,function(c,t){stepBg(c);var p=mod(t,6)/6,n=seg(p,0,.85);belt(c,24,282,512,t*90);
+  for(var i=0;i<7;i++){var x=mod(t*90+i*84,590)-30;vessel(c,'bottle',x,282,38,84,{fill:1,color:C.water,cap:1,dark:true,t:t})}
+  rr(c,60,44,440,112,10,'#0B1830','#36588F',1.5);txt(c,'finished bottles each hour',280,70,'#8DA3C8',15);
+  rr(c,90,94,380,18,9,'#1D3156');rr(c,90,94,Math.max(18,340*n),18,9,C.orange);ln(c,430,84,430,124,C.green,4);txt(c,'target',430,138,C.green,14)},4.6);
+add('w5',560,400,function(c,t){stepBg(c);var n=Math.floor(mod(t/2,3)),nm=['placement','elevator','vibrating'];
+  for(var i=0;i<3;i++){var x=100+i*180,on=i===n;rr(c,x-80,70,160,244,10,on?'rgba(236,95,26,.12)':'rgba(255,255,255,.04)',on?C.orange:'#2A4778',2);txt(c,nm[i],x,336,on?'#fff':'#8DA3C8',15)}
+  var q=mod(t*.8,1);vessel(c,'bottle',100,300,44,92,{fill:1,color:C.water,dark:true,t:t});var hy=120+ease(Math.min(q*1.6,1))*86;closure(c,'screw',100,hy,neckW('bottle',44),{});hand(c,134,hy-6,true);
+  c.save();c.translate(0,0);ln(c,246,290,316,130,'#8795AB',22);for(var j=0;j<5;j++){var u=mod(t*.35+j/5,1);rr(c,246+70*u-9,290-160*u-12,18,11,3,C.orange)}rr(c,228,276,52,30,5,'#C3CDDB','#6F7D95');c.restore();ln(c,320,130,336,178,'#8FA3C4',5);
+  c.beginPath();c.ellipse(460,230,62,24,0,0,7);c.fillStyle='#C3CDDB';c.fill();rr(c,398,230,124,32,10,'#AEB9CB');c.beginPath();c.ellipse(460,228,62,22,0,0,7);c.fillStyle='#DCE3EE';c.fill();c.strokeStyle='#6F7D95';c.stroke();
+  for(var s=0;s<11;s++){var a=t*1.8+s*.57,rad=26+(s%3)*11;rr(c,460+Math.cos(a)*rad-7,226+Math.sin(a)*rad*.34-5+Math.sin(t*50+s)*1,14,9,2,C.orange)}ln(c,516,214,522,150,'#8FA3C4',5)},.7);
+add('w6',560,400,function(c,t){stepBg(c);var T=3,n=mod(Math.floor(t/T),3),p=mod(t,T)/T,a=ease(seg(p,0,.25));var F=[['bottle',96,220],['jar',150,170],['hex',140,230]],f=F[n],pr=F[mod(n+2,3)];
+  var w=pr[1]+(f[1]-pr[1])*a,h=pr[2]+(f[2]-pr[2])*a;vessel(c,f[0],270,352,w,h,{fill:.75,color:[C.water,C.honey,C.spray][n],dark:true,t:t});
+  ln(c,430,352,430,352-h,'#fff',3);for(var y=352;y>=352-h;y-=22)ln(c,430,y,444,y,'#fff',2);arrow(c,430,352-h+30,430,352-h+2,'#fff');txt(c,'height',492,352-h/2,'#fff',15);
+  var nw=neckW(f[0],w);ln(c,270-nw/2,352-h-20,270+nw/2,352-h-20,C.orange,3);ln(c,270-nw/2,352-h-28,270-nw/2,352-h-12,C.orange,3);ln(c,270+nw/2,352-h-28,270+nw/2,352-h-12,C.orange,3);txt(c,'neck size',270,352-h-40,C.orange,15);
+  txt(c,'shape',96,170,'#8DA3C8',15);txt(c,'material',96,200,'#8DA3C8',15)},2);
+add('w7',560,400,function(c,t){stepBg(c);var p=mod(t,5.4)/5.4,r=ease(seg(p,.08,.3))*(1-ease(seg(p,.68,.86)));
+  c.save();c.translate(210,214);c.rotate(r*Math.PI);vessel(c,'bottle',0,102,84,190,{fill:.7,color:C.water,dark:true,t:t});closure(c,'screw',0,-88,neckW('bottle',84),{});c.restore();
+  rr(c,130,342,160,12,4,'#8795AB');if(p>.34&&p<.66)txt(c,'leak check',210,380,'#fff',15);
+  dot(c,420,150,52,'#F4F6F9');c.beginPath();c.moveTo(420,150);c.arc(420,150,44,-1.571,-1.571+6.283*seg(p,.06,.9));c.fillStyle='rgba(236,95,26,.35)';c.fill();var a=-1.571+6.283*seg(p,.06,.9);ln(c,420,150,420+Math.cos(a)*40,150+Math.sin(a)*40,C.orange,4);dot(c,420,150,5,C.navy);txt(c,'timed run',420,224,'#8DA3C8',15);
+  [['tightness',.45],['leakage',.65],['output',.9]].forEach(function(l,i){var y=268+i*30;rr(c,360,y-10,20,20,4,p>l[1]?C.green:null,p>l[1]?C.green:'#5C7BB0');if(p>l[1]){ln(c,364,y,369,y+5,'#fff',2.5);ln(c,369,y+5,377,y-5,'#fff',2.5)}txt(c,l[0],394,y,'#DDE8F8',15,'left')})},5.1);
+
+/* ---------- closure cards ---------- */
+KINDS.forEach(function(k){add('c-'+k,260,230,scene(k,260,230,206,k==='lug'?1:.96),3.2)});
+
+/* ---------- method panels ---------- */
+add('d-chuck',520,280,function(c,t){bg(c,520,280);floor(c,520,262);var T=4,p=mod(t,T)/T,cls=seg(p,.35,.8),dn=Math.min(ease(seg(p,.12,.36)),1-ease(seg(p,.82,1))),sp=p>.35&&p<.8;
+  [130,390].forEach(function(x){vessel(c,'bottle',x,250,76,150,{fill:.85,color:C.water,t:t});rr(c,x-58,250,116,12,3,'#8795AB')});
+  var ty=100,nw=neckW('bottle',76);
+  var y1=ty-(1-cls)*7;closure(c,'screw',130,y1,nw,{phase:sp?t*70:0});chuck(c,130,y1-12-(1-dn)*40,nw+10,-6,sp?t*80:0);
+  closure(c,'screw',390,y1,nw,{phase:sp?t*70:0});spindles(c,390,y1-4,nw,dn,sp?t*15:0,18);
+  txt(c,'chuck: from above',130,272,C.navy,13);txt(c,'spindle: from the sides',390,272,C.navy,13);ln(c,260,30,260,240,'#C3CDDC',1.5)},2.6);
+add('d-diptube',520,280,function(c,t){bg(c,520,280);floor(c,520,262);var T=5,n=mod(Math.floor(t/T),2),p=mod(t,T)/T,kind=n?'trigger':'pump';var enter=ease(seg(p,.05,.5)),cls=Math.min(ease(seg(p,.5,.62)),1-ease(seg(p,.88,1))),sp=p>.6&&p<.88;
+  var top=112,nw=neckW('bottle',110);vessel(c,'bottle',230,250,110,138,{fill:.72,color:n?C.spray:C.lotion,t:t});
+  var y=top-(1-enter)*66;var tl=120,sway=(1-enter)*18*Math.sin(t*4)+6;
+  closure(c,kind,230,y,nw,{color:n?C.orange:C.navy,tube:Math.min(tl,246-y),bend:sway,phase:sp?t*60:0});
+  spindles(c,230,y-3,nw,cls,sp?t*15:0,17);
+  [['tube enters first',.04,.5],['collar tightens',.52,.9]].forEach(function(s,i){var on=p>s[1]&&p<s[2];rr(c,352,92+i*54,152,40,6,on?C.navy:'#fff','#6F7D95',1.4);txt(c,s[0],428,112+i*54,on?'#fff':C.slate,12.5)});
+  ln(c,230,258,230,258,C.navy,1)},3.2);
+add('d-press',520,280,function(c,t){bg(c,520,280);floor(c,520,262);var T=3.4,n=mod(Math.floor(t/T),3),p=mod(t,T)/T,seat=ease(seg(p,.3,.68));var top=120,nw=neckW('bottle',70);
+  belt(c,12,244,496,0);
+  var x=n===0?260:-40+p*620,s2=n===0?seat:cl((x-170)/140);
+  vessel(c,'bottle',x,244,70,124,{fill:.85,color:C.juice,t:t});var y=top-(1-s2)*13;closure(c,'press',x,y,nw,{color:'#5B7FC4'});
+  if(n===0){var py=y-14-(1-ease(seg(p,.05,.3)))*40-ease(seg(p,.78,1))*40;presser(c,260,py,nw+16,-6);if(p>.35&&p<.66)arrow(c,322,50,322,96,C.orange,5)}
+  else if(n===1){var over=Math.abs(x-260)<nw?y-16-26:y-48+((Math.abs(x-260)-nw)>40?4:0);var ry=Math.min(y-40,top-40)+((x>200&&x<330)?4:0);metal(c,254,-6,12,ry+6,2);wheel(c,260,ry+4,22,t*7)}
+  else{c.save();ln(c,150,62,330,104,'#27334A',13);for(var i=0;i<8;i++){var q=mod(i/8+t*.7,1);ln(c,150+180*q,56+42*q,156+180*q,66+42*q,'#7F8FAA',2)}wheel(c,150,62,17,t*8);wheel(c,330,104,17,t*8);metal(c,236,-6,12,70,2);c.restore()}
+  ['pressing head','roller','belt'].forEach(function(s,i){rr(c,372,24+i*34,132,26,13,i===n?C.navy:'#fff','#6F7D95',1.2);txt(c,s,438,37+i*34,i===n?'#fff':C.slate,12)})},2.2);
+function jarLug(c,x,t,close,vac,pull){var w=118,h=116,base=240,top=base-h,nw=neckW('jar',w);vessel(c,'jar',x,base,w,h,{fill:.62,color:C.honey,kind:'paste',t:t});
+  var n=vac?Math.round(12*(1-pull)):12;for(var i=0;i<n;i++)dot(c,x-40+rnd(i)*80,top+18+rnd(i+7)*20+Math.sin(t*3+i)*2,2.4,'#7EA3DE');
+  closure(c,'lug',x,top-(1-close)*9,nw,{color:C.gold,phase:(1-close)*20});
+  if(vac&&pull>.8){c.beginPath();c.moveTo(x-22,top-8);c.quadraticCurveTo(x,top-3,x+22,top-8);c.strokeStyle='#7A5A10';c.lineWidth=2;c.stroke()}return top}
+add('d-lug',520,280,function(c,t){bg(c,520,280);floor(c,520,252);var T=4.6,p=mod(t,T)/T,cls=ease(seg(p,.4,.72)),pull=ease(seg(p,.28,.64)),bd=Math.min(ease(seg(p,.06,.28)),1-ease(seg(p,.8,.96)));
+  var top=jarLug(c,130,t,cls,false,0);c.beginPath();c.arc(130,top-26,40,Math.PI*1.15,Math.PI*(1.15+.7*cls));c.strokeStyle=C.orange;c.lineWidth=3.5;c.stroke();var e=Math.PI*(1.15+.7*cls);if(cls>.1)arrow(c,130+Math.cos(e-.15)*40,top-26+Math.sin(e-.15)*40,130+Math.cos(e)*40,top-26+Math.sin(e)*40,C.orange,3.5);
+  var top2=jarLug(c,390,t,cls,true,pull);bell(c,390,top2+22-(1-bd)*130,134,84,-8,t,pull<1?pull:0);
+  txt(c,'conventional',130,267,C.navy,13);txt(c,'vacuum',390,267,C.navy,13);ln(c,260,30,260,236,'#C3CDDC',1.5)},2.9);
+add('d-ropp',520,280,function(c,t){bg(c,520,280);floor(c,520,262);var T=5,p=mod(t,T)/T,drop=ease(seg(p,.04,.24)),form=seg(p,.32,.78),inw=Math.min(ease(seg(p,.24,.36)),1-ease(seg(p,.8,.94)));
+  var x=210,nt=92;c.beginPath();c.moveTo(x-62,262);c.lineTo(x-62,200);c.quadraticCurveTo(x-60,168,x-26,156);c.lineTo(x-26,nt);c.lineTo(x+26,nt);c.lineTo(x+26,156);c.quadraticCurveTo(x+60,168,x+62,200);c.lineTo(x+62,262);c.closePath();metalFill(c,x);
+  var y=nt-10-(1-drop)*70;var g=c.createLinearGradient(x-34,0,x+34,0);g.addColorStop(0,'#9EA9BA');g.addColorStop(.35,'#F4F7FB');g.addColorStop(1,'#8B97AB');rr(c,x-32,y,64,60,5,g,'#66748C',1.2);
+  for(var i=0;i<3;i++){if(form>i/3.4){var ly=y+14+i*10;c.beginPath();c.moveTo(x-32,ly+3);c.quadraticCurveTo(x,ly-2+Math.sin(t*30)*(form<1?1:0),x+32,ly+3);c.strokeStyle='#66748C';c.lineWidth=2;c.stroke()}}
+  if(form>.8){for(var d=x-30;d<x+30;d+=9)ln(c,d,y+49,d+4,y+49,'#33405A',2);ln(c,x-32,y+55,x+32,y+55,'#66748C',2.5)}
+  var a=t*13,off=(1-inw)*46;[[-1,y+24],[1,y+55]].forEach(function(s){var rx=x+s[0]*(44+off);ln(c,rx,s[1],x+s[0]*120,s[1],'#6F7D95',7);wheel(c,rx,s[1],13,a*s[0]);rr(c,x+s[0]*120-8,s[1]-16,16,32,3,C.navy)});
+  metal(c,x-7,-6,14,Math.max(8,y-8),2);metal(c,x-26,y-9,52,9,3,true);
+  [['shell placed',0,.26],['thread formed',.3,.62],['ring locked',.64,.9]].forEach(function(s,i){var on=p>=s[1]&&p<s[2];rr(c,362,86+i*46,142,34,6,on?C.navy:'#fff','#6F7D95',1.4);txt(c,s[0],433,103+i*46,on?'#fff':C.slate,12.5)})},3.7);
+function metalFill(c,x){var g=c.createLinearGradient(x-62,0,x+62,0);g.addColorStop(0,'#7FA9D9');g.addColorStop(.35,'#DCEBFA');g.addColorStop(1,'#6E98C9');c.fillStyle=g;c.fill();c.strokeStyle='#4E6E99';c.lineWidth=1.6;c.stroke()}
+add('d-induction',520,280,function(c,t){bg(c,520,280);floor(c,520,262);var T=5,p=mod(t,T)/T,x=-60+ease(seg(p,0,.3))*320+ease(seg(p,.72,1))*330,heat=p>.3&&p<.72,bond=seg(p,.36,.66);
+  belt(c,12,244,496,x);vessel(c,'bottle',x,244,80,130,{fill:.8,color:C.water,t:t});var nw=neckW('bottle',80),top=114;
+  rr(c,x-nw/2-4,top-14,nw+8,18,3,'rgba(236,95,26,.75)','#7C3410',1);ln(c,x-nw/2+1,top,x+nw/2-1,top,bond>.9?C.green:(bond>0?'#FF5A36':'#C9D2DE'),4);
+  metal(c,196,20,128,34,8,true);metal(c,252,-6,16,26,2);for(var i=0;i<5;i++)ln(c,214+i*23,54,214+i*23,62,'#B5651D',7);
+  if(heat)for(var j=0;j<3;j++){var q=mod(t*1.6+j/3,1);c.globalAlpha=1-q;c.beginPath();c.arc(260,60,14+q*44,.2*Math.PI,.8*Math.PI);c.strokeStyle=C.orange;c.lineWidth=3;c.stroke();c.globalAlpha=1}
+  rr(c,362,92,142,74,8,'#fff','#6F7D95',1.4);txt(c,'foil liner',433,112,C.slate,12.5);ln(c,386,138,480,138,bond>.9?C.green:(bond>0?'#FF5A36':'#C9D2DE'),7);txt(c,bond>.9?'bonded':(bond>0?'heating':'after capping'),433,155,bond>.9?C.green:C.navy,12)},3.4);
+
+/* ---------- bottle compatibility ---------- */
+function tile(c){bg(c,240,170);floor(c,240,152)}
+function grip(c,x,y,side,col){rr(c,side<0?x-12:x,y-20,12,40,3,col||C.orange);ln(c,side<0?x-12:x+12,y,side<0?10:230,y,'#6F7D95',6)}
+add('b-round',240,170,function(c,t){tile(c);vessel(c,'bottle',120,152,62,120,{fill:.85,color:C.water,t:t});var p=mod(t,3.6)/3.6,held=p>.5;
+  if(!held){c.save();c.beginPath();c.rect(90,92,60,24);c.clip();for(var i=0;i<4;i++){var q=mod(t*.9+i/4,1);ln(c,91+q*58,94,91+q*58,114,'rgba(22,48,92,.5)',3)}c.restore();arrow(c,76,60,96,46,C.orange);}
+  else{ln(c,120-8,104,120+8,104,'rgba(22,48,92,.5)',3)}
+  var g=held?1:0;var o=(1-ease(seg(p,.45,.58)))*34;grip(c,89-o,110,-1);grip(c,151+o,110,1);if(p>.64)tick(c,208,30,13)},3);
+add('b-square',240,170,function(c,t){tile(c);var p=mod(t,3.6)/3.6,al=ease(seg(p,.1,.55)),sk=(1-al)*.22;c.save();c.translate(120,152);c.transform(1,0,sk,1,0,0);rr(c,-36,-112,72,112,6,'#DCEBFA','#6C7C99',1.6);rr(c,-35,-80,70,79,5,C.water);rr(c,-14,-128,28,18,2,'#fff','#6C7C99');rr(c,-30,-62,60,26,2,C.navy);c.restore();
+  var o=(1-al)*28;[[-1],[1]].forEach(function(s){var gx=120+s[0]*(42+o);rr(c,gx-4,42,8,108,3,C.orange);ln(c,gx,96,120+s[0]*112,96,'#6F7D95',5)});if(p>.6)tick(c,208,26,13)},3);
+add('b-glass',240,170,function(c,t){tile(c);var p=mod(t,4)/4,h=[96,104,100][mod(Math.floor(t/4),3)];vessel(c,'jar',112,152,78,h,{fill:.7,color:C.honey,kind:'paste',t:t});var d=ease(seg(p,.12,.45));
+  var y=14+(152-h-14-6)*d;metal(c,72,y-8,80,8,3,true);ln(c,112,0,112,y-8,'#6F7D95',5);ln(c,186,152,186,152-h,C.navy,2);ln(c,178,152-h,194,152-h,C.navy,2);ln(c,178,152,194,152,C.navy,2);
+  if(p>.5)[[73,112],[151,112]].forEach(function(s,i){var q=mod(t*1.5+i*.5,1);c.globalAlpha=1-q;c.beginPath();c.arc(s[0],s[1],5+q*12,0,7);c.strokeStyle=C.orange;c.lineWidth=2.5;c.stroke();c.globalAlpha=1;dot(c,s[0],s[1],4,C.orange)})},2.4);
+add('b-plastic',240,170,function(c,t){tile(c);var p=mod(t,3.4)/3.4,s=Math.sin(seg(p,.15,.85)*Math.PI),d=s*15;
+  c.beginPath();c.moveTo(86,148);c.quadraticCurveTo(86+d,104,90,60+d*.4);c.quadraticCurveTo(94,46+d*.5,108,42+d*.5);c.lineTo(108,30+d*.5);c.lineTo(132,30+d*.5);c.lineTo(132,42+d*.5);c.quadraticCurveTo(146,46+d*.5,150,60+d*.4);c.quadraticCurveTo(154-d,104,154,148);c.quadraticCurveTo(150,153,144,152);c.lineTo(96,152);c.quadraticCurveTo(88,153,86,148);c.closePath();c.fillStyle='#CFE4FA';c.fill();c.strokeStyle='#6C7C99';c.lineWidth=1.6;c.stroke();
+  presser(c,120,28+d*.5,36,-6);arrow(c,178,30,178,30+14+d,C.orange,4);if(s>.4){arrow(c,70,104,90+d*.5,104,'#D94332');arrow(c,170,104,150-d*.5,104,'#D94332')}},1.7);
+add('b-light',240,170,function(c,t){tile(c);var p=mod(t,4.4)/4.4,sup=ease(seg(p,.5,.62)),a=Math.sin(t*7)*.09*(1-sup)*seg(p,0,.2);belt(c,10,142,220,t*30);
+  c.save();c.translate(120,142);c.rotate(a);vessel(c,'bottle',0,0,34,120,{fill:.25,color:C.spray,t:t});c.restore();var o=(1-sup)*44;[[-1],[1]].forEach(function(s){var gx=120+s[0]*(23+o);rr(c,gx-4,58,8,70,3,C.orange);ln(c,gx,92,120+s[0]*112,92,'#6F7D95',5)});if(p>.66)tick(c,208,26,13)},3.4);
+add('b-narrow',240,170,function(c,t){tile(c);var p=mod(t,3.8)/3.8,al=ease(seg(p,.08,.42)),dn=ease(seg(p,.48,.74));var x=120+(1-al)*34*Math.sin(t*5);vessel(c,'perfume',120,152,86,100,{fill:.8,color:C.lotion,t:t});
+  var y=28+dn*28;closure(c,'screw',x,y,neckW('perfume',86),{});ln(c,120,8,120,52,'rgba(236,95,26,.55)',1.5);c.beginPath();c.arc(120,52,22,0,7);c.strokeStyle=al>.95?C.green:C.orange;c.setLineDash([4,4]);c.lineWidth=2;c.stroke();c.setLineDash([]);if(p>.78)tick(c,208,30,13)},3.2);
+add('change',520,320,function(c,t){bg(c,520,320);floor(c,520,300);var T=4.4,n=mod(Math.floor(t/T),2),p=mod(t,T)/T,a=ease(seg(p,.1,.55));var A=[[54,128,36],[92,100,62]],f=A[n],pr=A[1-n];
+  var w=pr[0]+(f[0]-pr[0])*a,h=pr[1]+(f[1]-pr[1])*a,cw=pr[2]+(f[2]-pr[2])*a;belt(c,30,268,360,0);
+  vessel(c,n?'jar':'bottle',210,268,w,h,{fill:.8,color:n?C.honey:C.water,t:t});
+  var hy=268-h-50+Math.sin(seg(p,.62,.86)*Math.PI)*36;
+  var out=Math.sin(seg(p,.04,.6)*Math.PI);metal(c,204,-6,12,Math.max(4,hy-24),2);metal(c,210-cw/2-8,hy-30,cw+16,20,5,true);
+  var jx=out*150;c.globalAlpha=1;rr(c,210-cw/2-6+jx,hy-10,10,18,2,out>.05?C.orange:C.dark);rr(c,210+cw/2-4+jx,hy-10,10,18,2,out>.05?C.orange:C.dark);
+  [[-1],[1]].forEach(function(s){var gx=210+s[0]*(w/2+10);rr(c,gx-5,208,10,52,3,C.orange);ln(c,gx,234,210+s[0]*150,234,'#6F7D95',6)});
+  ln(c,470,268,470,268-h,C.navy,2);arrow(c,470,268-h+26,470,268-h,C.navy,2);
+  rr(c,392,24,114,100,8,'#fff','#6F7D95',1.4);['guides','head height','chuck','feed track'].forEach(function(s,i){var on=p>.14+i*.14;dot(c,406,42+i*22,5,on?C.green:'#C3CDDC');txt(c,s,418,43+i*22,C.navy,11.5,'left')})},3.9);
+
+/* ---------- torque ---------- */
+var TQ=[[18,9],[24,12],[28,14],[38,19],[48,24]];
+add('gauge',520,380,function(c,t,o){bg(c,520,380,true);var i=o.variant||0,v=TQ[i],cur=o.shown==null?v[1]:o.shown;o.shown=cur+(v[1]-cur)*.12;
+  var cw=o.sw==null?v[0]:o.sw;o.sw=cw+(v[0]-cw)*.12;
+  dial(c,330,190,130,o.shown/28);txt(c,Math.round(o.shown)+' lb-in',330,272,'#fff',28);txt(c,'trial estimate',330,306,C.orange,15);
+  var W=o.sw*2.5,hw=W/2-3,bx=104;c.save();c.beginPath();c.moveTo(bx-hw,224);c.lineTo(bx-hw,256);c.bezierCurveTo(bx-hw,284,bx-82,278,bx-82,312);c.lineTo(bx-82,381);c.lineTo(bx+82,381);c.lineTo(bx+82,312);c.bezierCurveTo(bx+82,278,bx+hw,284,bx+hw,256);c.lineTo(bx+hw,224);c.closePath();c.fillStyle='rgba(205,226,255,.14)';c.fill();c.strokeStyle='#9DBBE6';c.lineWidth=1.6;c.stroke();
+  rr(c,bx-W/2-5,178,W+10,48,6,C.orange,'#7C3410',1.5);ridges(c,bx-W/2-5,178,W+10,48,t*40);c.restore();
+  arrow(c,bx-4,150,bx-W/2-4,150,'#fff',2.5);arrow(c,bx+4,150,bx+W/2+4,150,'#fff',2.5);txt(c,v[0]+' mm cap',bx,124,'#fff',17)},1);
+add('tester',520,340,function(c,t){bg(c,520,340,true);floor(c,520,312,true);var T=5,p=mod(t,T)/T,grip=ease(seg(p,.06,.22)),turn=seg(p,.26,.74),brk=.52,ang=turn<brk?turn*.5:.26+(turn-brk)*4;
+  metal(c,52,296,200,18,5,true);vessel(c,'bottle',152,296,92,156,{fill:.8,color:C.water,dark:true,t:t});var o=(1-grip)*30;rr(c,92-o,222,14,52,3,C.orange);rr(c,198+o,222,14,52,3,C.orange);
+  var cy=140-seg(p,.68,.82)*14;closure(c,'screw',152,cy,neckW('bottle',92),{phase:-ang*60});chuck(c,152,cy-12-(1-grip)*30,neckW('bottle',92)+10,22,-ang*60);metal(c,124,4,56,22,5,true);
+  if(turn>0&&turn<1){c.beginPath();c.arc(152,98,52,Math.PI*1.9,Math.PI*1.2,true);c.strokeStyle='#fff';c.lineWidth=2.5;c.stroke();arrow(c,152+Math.cos(Math.PI*1.28)*52,98+Math.sin(Math.PI*1.28)*52,152+Math.cos(Math.PI*1.18)*52,98+Math.sin(Math.PI*1.18)*52,'#fff',2.5)}
+  rr(c,280,60,216,200,8,'#0B1830','#36588F',1.4);txt(c,'removal torque',388,84,'#DDE8F8',14);ln(c,304,236,476,236,'#5C7BB0',2);ln(c,304,236,304,106,'#5C7BB0',2);
+  function f(u){return u<brk?Math.pow(u/brk,1.5):Math.max(.12,1-(u-brk)*3.4)}
+  c.beginPath();for(var i=0;i<=60;i++){var u=turn*i/60,X=306+u*166,Y=234-f(u)*104;i?c.lineTo(X,Y):c.moveTo(X,Y)}c.strokeStyle=C.orange;c.lineWidth=3.5;c.stroke();
+  if(turn>brk){dot(c,306+brk*166,130,6,C.green);txt(c,'peak',306+brk*166+30,126,C.green,13)}},4);
+function fault(c){bg(c,220,150);floor(c,220,136)}
+function fb(c,t,x,tilt){vessel(c,'bottle',x||110,136,54,94,{fill:.75,color:C.water,t:t})}
+var NW=neckW('bottle',54);
+add('f-leak',220,150,function(c,t){fault(c);fb(c,t);closure(c,'screw',110,42,NW,{});var p=mod(t,1.6)/1.6;for(var i=0;i<2;i++){var q=mod(p+i*.5,1);dot(c,110+NW/2+6+i*2,46+q*q*84,3.4*(1-q*.3),C.water)}c.beginPath();c.ellipse(138,136,8+mod(t,4)*3,2.5,0,0,7);c.fillStyle=C.water;c.fill()},.9);
+add('f-crack',220,150,function(c,t){fault(c);fb(c,t);var p=mod(t,3)/3,y=42;closure(c,'screw',110,y,NW,{});chuck(c,110,y-12-(1-ease(seg(p,0,.35)))*22,NW+10,-6,p<.5?t*60:0);var k=seg(p,.45,.65);if(k>0){var pts=[[108,30],[113,35],[106,39],[112,46]];for(var i=0;i<pts.length-1;i++)if(k>i/3)ln(c,pts[i][0]+14,pts[i][1],pts[i+1][0]+14,pts[i+1][1],'#1A0B05',2.5);if(p>.6)cross(c,188,30,12)}},2.4);
+add('f-tilt',220,150,function(c,t){fault(c);fb(c,t);var p=mod(t,3)/3,a=ease(seg(p,.1,.5))*.3;c.save();c.translate(110,40-(1-seg(p,0,.4))*18);c.rotate(a);closure(c,'screw',0,0,NW,{});c.restore();ln(c,80,26,140,26,'rgba(22,48,92,.35)',1.5);if(p>.55){ln(c,82,22,138,40,C.orange,2);cross(c,188,30,12)}},2.4);
+add('f-slip',220,150,function(c,t){fault(c);fb(c,t);closure(c,'screw',110,42,NW,{});chuck(c,110,24,NW+16,-6,t*110);for(var i=0;i<3;i++){var q=mod(t*2+i/3,1);c.globalAlpha=1-q;ln(c,136+q*16,26+i*6,146+q*18,24+i*6,C.orange,2.5);ln(c,84-q*16,26+i*6,74-q*18,24+i*6,C.orange,2.5);c.globalAlpha=1}cross(c,188,30,12)},.8);
+add('f-rotate',220,150,function(c,t){fault(c);fb(c,t);c.save();c.beginPath();c.rect(84,76,52,36);c.clip();for(var i=0;i<4;i++){var q=mod(t*1.3+i/4,1);rr(c,76+q*62,80,10,28,2,C.navy)}c.restore();closure(c,'screw',110,42,NW,{phase:t*70});chuck(c,110,30,NW+10,-6,t*70);rr(c,58,86,10,34,3,'#8795AB');rr(c,152,86,10,34,3,'#8795AB');arrow(c,150,60,166,76,C.orange);cross(c,188,30,12)},.8);
+add('f-vac',220,150,function(c,t){fault(c);vessel(c,'jar',88,136,80,84,{fill:.6,color:C.honey,kind:'paste',t:t});var p=mod(t,3)/3,pop=Math.abs(Math.sin(t*6))*(p>.35?3:0);closure(c,'lug',88,52-pop,neckW('jar',80),{});for(var i=0;i<4;i++){var q=mod(t*.9+i/4,1);dot(c,130-q*30,30+q*20,2.5,'#7EA3DE')}dot(c,176,96,28,'#fff');c.beginPath();c.arc(176,96,28,0,7);c.strokeStyle='#6F7D95';c.lineWidth=2;c.stroke();var a=Math.PI*(1.7-.7*seg(p,.3,.8));ln(c,176,96,176+Math.cos(a)*21,96+Math.sin(a)*21,C.orange,3);dot(c,176,96,4,C.navy);cross(c,188,30,12)},2);
+
+/* ---------- speed ---------- */
+add('output',1200,250,function(c,t,o){var nar=o.cw&&o.cw<640,W=nar?420:1200,T=12,p=mod(t,T)/T,mid=!nar&&o.cw&&o.cw<900,fs=nar?17:(mid?24:15);bg(c,W,250,true);
+  var ev=[['refill',.2,.31],['inspection',.47,.55],['changeover',.7,.86]],stop=false,lost=0;
+  ev.forEach(function(e){if(p>=e[1]&&p<e[2])stop=e[0];lost+=cl((p-e[1])/(e[2]-e[1]))*(e[2]-e[1])});
+  var x0=nar?18:230,x1=nar?402:1150,L=x1-x0;
+  txt(c,'theoretical',nar?x0:200,nar?30:62,'#DDE8F8',fs,nar?'left':'right');rr(c,x0,48,L,28,14,'#1D3156');rr(c,x0,48,Math.max(28,L*p),28,14,'#5B86D6');
+  txt(c,'finished',nar?x0:200,nar?100:132,'#fff',fs,nar?'left':'right');rr(c,x0,118,L,28,14,'#1D3156');rr(c,x0,118,Math.max(28,L*(p-lost)),28,14,C.orange);
+  ev.forEach(function(e){var a=x0+L*e[1],b=x0+L*e[2],on=stop===e[0];rr(c,a,166,b-a,8,4,on?C.orange:'#45619A');txt(c,e[0],(a+b)/2,nar?198:196,on?C.orange:'#8DA3C8',mid?21:13)});
+  var xp=Math.max(x0,x0+L*p);ln(c,xp,36,xp,176,'rgba(255,255,255,.6)',2);
+  dot(c,x0+Math.max(14,L*(p-lost)),132,7,'#fff')},10.6);
+S.output.nw=420;
+
+/* ---------- cap feeding ---------- */
+function fd(c){bg(c,300,220);floor(c,300,204)}
+add('fd-hand',300,220,function(c,t){fd(c);var p=mod(t,3.4)/3.4,pl=ease(seg(p,.1,.5)),sp=p>.58&&p<.82;var x=150+(1-ease(seg(p,0,.1)))*0;vessel(c,'bottle',150,204,70,108,{fill:.85,color:C.water,t:t});var y=96-(1-pl)*52;closure(c,'screw',150,y,neckW('bottle',70),{phase:sp?t*70:0});if(p<.56||p>.9)hand(c,184+ease(seg(p,.9,1))*0,y-5,true);else spindles(c,150,y-4,neckW('bottle',70),Math.min(seg(p,.56,.64),1-seg(p,.84,.9)),sp?t*15:0,14)},1.4);
+add('fd-elev',300,220,function(c,t){fd(c);rr(c,18,142,92,62,8,'#C3CDDB','#6F7D95',1.6);for(var i=0;i<14;i++)rr(c,30+rnd(i)*58,150+rnd(i+3)*26,16,9,2,C.orange);
+  ln(c,86,176,196,44,'#27334A',26);for(var k=0;k<6;k++){var q=mod(t*.28+k/6,1);var x=86+110*q,y=176-132*q;ln(c,x-9,y-8,x+9,y+7,'#8795AB',3);rr(c,x-9,y-15,17,10,2,C.orange)}wheel(c,86,176,13,t*3);wheel(c,196,44,13,t*3);
+  c.beginPath();c.moveTo(206,48);c.quadraticCurveTo(262,54,262,116);c.strokeStyle='#8FA3C4';c.lineWidth=12;c.stroke();for(var j=0;j<3;j++){var u=mod(t*.7+j/3,1),v=1-u;rr(c,v*v*206+2*v*u*262+u*u*262-8,v*v*48+2*v*u*54+u*u*116-5,16,9,2,C.orange)}
+  vessel(c,'bottle',262,204,40,66,{fill:.85,color:C.water,t:t});closure(c,'screw',262,138,neckW('bottle',40),{})},1.2);
+add('fd-vib',300,220,function(c,t){fd(c);var j=Math.sin(t*48)*.8;c.save();c.translate(j,0);rr(c,38,134,170,44,14,'#AEB9CB','#6F7D95',1.6);c.beginPath();c.ellipse(123,132,85,34,0,0,7);c.fillStyle='#DCE3EE';c.fill();c.strokeStyle='#6F7D95';c.stroke();
+  c.beginPath();for(var i=0;i<=80;i++){var a=i/80*Math.PI*4,r=20+i/80*58,x=123+Math.cos(a)*r,y=132+Math.sin(a)*r*.38;i?c.lineTo(x,y):c.moveTo(x,y)}c.strokeStyle='#8795AB';c.lineWidth=4;c.stroke();
+  for(var s=0;s<12;s++){var u=mod(t*.1+s/12,1),a2=u*Math.PI*4,r2=20+u*58;rr(c,123+Math.cos(a2)*r2-7,132+Math.sin(a2)*r2*.38-8,14,9,2,C.orange)}c.restore();metal(c,70,178,28,26,3);metal(c,150,178,28,26,3);
+  ln(c,200,134,272,176,'#8795AB',9);for(var q=0;q<3;q++){var w=mod(t*.6+q/3,1);rr(c,200+72*w-8,126+42*w-5,16,9,2,C.orange)}},1.2);
+add('fd-mag',300,220,function(c,t){fd(c);var a=t*1.1;dot(c,92,112,74,'#C3CDDB');dot(c,92,112,62,'#DCE3EE');for(var i=0;i<12;i++){var r=a+i*Math.PI/6;var x=92+Math.cos(r)*48,y=112+Math.sin(r)*48;c.save();c.translate(x,y);c.rotate(r);rr(c,-9,-9,18,18,4,null,'#6F7D95',1.5);if(Math.sin(r)>-.7||Math.cos(r)<0)rr(c,-7,-7,14,14,4,C.orange);c.restore()}dot(c,92,112,18,C.navy);for(var k=0;k<3;k++)ln(c,92,112,92+Math.cos(a+k*2.09)*16,112+Math.sin(a+k*2.09)*16,'#fff',2);
+  ln(c,140,80,226,70,'#8FA3C4',12);var u=mod(t*.8,1);rr(c,140+86*u-8,76-10*u-6,16,10,2,C.orange);
+  var p=mod(t,3)/3,cy=70+Math.sin(seg(p,.15,.7)*Math.PI)*24;vessel(c,'bottle',240,204,50,92,{fill:.85,color:C.water,t:t});closure(c,'screw',240,112-(p>.45?0:(1-seg(p,0,.45))*30),neckW('bottle',50),{phase:p>.45&&p<.85?t*70:0});chuck(c,240,100-(1-Math.sin(seg(p,.3,1)*Math.PI))*26,neckW('bottle',50)+10,-6,t*40)},1.8);
+add('sensor',520,300,function(c,t){bg(c,520,300);floor(c,520,276);var sp=70,off=t*sp;belt(c,12,226,496,off);metal(c,60,244,14,32,2);metal(c,446,244,14,32,2);
+  var hit=false,miss=false;for(var i=0;i<4;i++){var raw=off+i*150,x=mod(raw,600)-40,no=mod(Math.floor((off+i*150)/600)*4+i,4)===2;vessel(c,'bottle',x,226,54,100,{fill:.85,color:C.water,cap:no?0:1,t:t});if(Math.abs(x-260)<27){hit=true;if(no)miss=true}}
+  rr(c,244,242,32,24,4,C.dark);rr(c,244,100,32,18,4,C.dark);ln(c,260,118,260,226-100,'rgba(236,95,26,0)',1);
+  c.setLineDash([7,5]);ln(c,222,176,298,176,hit?C.green:C.orange,3);c.setLineDash([]);rr(c,206,164,16,24,4,C.navy);rr(c,298,164,16,24,4,C.navy);metal(c,210,188,8,36,1);metal(c,302,188,8,36,1);
+  rr(c,22,22,196,40,8,'#fff','#6F7D95',1.4);dot(c,42,42,9,hit?C.green:'#C3CDDC');txt(c,'bottle detected',60,43,C.navy,13,'left');
+  rr(c,302,22,196,40,8,miss?'#FDEBE8':'#fff',miss?'#D94332':'#6F7D95',1.4);dot(c,322,42,9,'#C3CDDC');txt(c,'cap not checked',340,43,miss?'#B7311F':C.slate,13,'left')},1.9);
+add('info',520,300,function(c,t){bg(c,520,300);floor(c,520,276);var n=Math.floor(mod(t/1.5,5)),flash=n===4&&mod(t,1.5)<.18;
+  vessel(c,'bottle',150,276,96,150,{fill:.6,color:C.lotion,t:t});closure(c,'pump',150,126,neckW('bottle',96),{color:C.navy,tube:140,bend:10});
+  var items=[['cap diameter',n===0],['cap height',n===1],['liner type',n===2],['dip tube length',n===3],['clear photos',n===4]];
+  items.forEach(function(it,i){var y=44+i*48;rr(c,336,y-17,164,34,6,it[1]?C.navy:'#fff','#6F7D95',1.4);txt(c,it[0],418,y,it[1]?'#fff':C.slate,13)});
+  var nw=neckW('bottle',96);if(n===0){ln(c,150-nw/2-4,142,150+nw/2+4,142,C.orange,4)}if(n===1){ln(c,106,112,106,130,C.orange,4)}if(n===2){ln(c,150-nw/2,127,150+nw/2,127,C.orange,5)}if(n===3){ln(c,190,126,190,266,C.orange,3);arrow(c,190,150,190,128,C.orange);arrow(c,190,240,190,266,C.orange)}
+  if(n===4){rr(c,222,60,70,48,8,C.dark);dot(c,257,84,15,'#9DBBE6');dot(c,257,84,7,C.navy);rr(c,232,52,22,10,3,C.dark);if(flash){c.fillStyle='rgba(255,255,255,.75)';c.fillRect(0,0,520,300)}}},3.2);
+
+/* ---------- machine types ---------- */
+add('ty-auto',560,320,function(c,t){bg(c,560,320,true);floor(c,560,296,true);var T=2.4,p=mod(t,T)/T,mv=p<.34,m=mv?ease(p/.34):1,w=mv?0:(p-.34)/.66,sp=130,base=244;
+  metal(c,30,30,500,14,4,true);metal(c,44,44,10,252,2);metal(c,506,44,10,252,2);
+  c.beginPath();c.moveTo(80,56);c.lineTo(176,56);c.lineTo(160,98);c.lineTo(96,98);c.closePath();c.fillStyle='#C3CDDB';c.fill();for(var i=0;i<9;i++)rr(c,98+mod(i*19+t*24,58),64+(i%3)*9+Math.sin(t*20+i),14,8,2,C.orange);ln(c,158,92,266,128,'#8FA3C4',6);
+  for(var j=0;j<3;j++){var q=mod(t*.8+j/3,1);rr(c,158+108*q-7,86+36*q-5,14,8,2,C.orange)}
+  belt(c,16,base,528,(Math.floor(t/T)+m)*sp);
+  var nw=neckW('bottle',48),top=base-96;
+  for(var k=-1;k<5;k++){var x=280+(k-2+m)*sp;if(x<0||x>560)continue;var done=mv?k>=2:k>2;vessel(c,'bottle',x,base,48,96,{fill:.9,color:C.water,dark:true,t:t});if(done)closure(c,'screw',x,top,nw,{})}
+  var dn=mv?0:Math.min(ease(seg(w,0,.3)),1-ease(seg(w,.75,1)));if(!mv){var cy=top-(1-ease(seg(w,0,.35)))*28;closure(c,'screw',280,cy,nw,{phase:t*70});chuck(c,280,cy-12-(1-dn)*26,nw+10,44,t*80)}else chuck(c,280,top-50,nw+10,44,0);
+  rr(c,414,62,76,52,6,'#0B1830','#36588F');for(var l=0;l<3;l++)dot(c,432+l*20,80,5,[C.green,C.orange,'#7EA3DE'][l]);for(var b=0;b<5;b++){var bh=4+Math.abs(Math.sin(t*3+b))*13;c.fillStyle='#4B79C4';c.fillRect(426+b*12,106-bh,7,bh)}
+  metal(c,80,262,14,34,2);metal(c,466,262,14,34,2)},1.7);
+add('ty-semi',560,320,function(c,t){bg(c,560,320,true);floor(c,560,296,true);var p=mod(t,4.4)/4.4,inn=ease(seg(p,0,.16)),pl=ease(seg(p,.18,.4)),press=p>.45&&p<.78,out=ease(seg(p,.82,1)),dn=Math.min(ease(seg(p,.46,.56)),1-ease(seg(p,.74,.82)));
+  rr(c,60,246,420,14,4,'#8795AB');metal(c,84,260,14,36,2);metal(c,442,260,14,36,2);
+  metal(c,124,44,30,202,6);metal(c,140,54,150,26,8,true);rr(c,130,180,18,46,4,C.deep);dot(c,139,192,4,C.green);dot(c,139,212,4,C.orange);
+  var x=280+(1-inn)*220+out*220,nw=neckW('bottle',58),top=246-108;vessel(c,'bottle',x,246,58,108,{fill:.9,color:C.water,dark:true,t:t});
+  var cy=p<.18?null:top-(1-pl)*34;if(cy!=null)closure(c,'screw',x,cy,nw,{phase:press?t*70:0});
+  chuck(c,280,top-52+dn*40,nw+10,80,press?t*80:0);
+  if(p<.44)hand(c,x+34,(cy==null?top-34:cy)-6,true);if(p>.82)hand(c,x+36,200,true);
+  c.save();c.translate(196,288);c.rotate(press?.05:-.2);rr(c,-30,-6,66,12,4,press?C.orange:'#46597F');c.restore();rr(c,160,292,28,8,2,'#46597F');
+  [['load',0,.18],['place',.18,.44],['activate',.45,.8],['unload',.82,1]].forEach(function(s,i){var on=p>=s[1]&&p<s[2];rr(c,470,76+i*38,78,28,6,on?C.orange:'#14294D',on?C.orange:'#36588F',1.2);txt(c,s[0],509,90+i*38,on?'#fff':'#8DA3C8',12.5)})},2.5);
+
+/* ---------- packaging line ---------- */
+add('line',1200,300,function(c,t){bg(c,1200,300,true);floor(c,1200,272,true);belt(c,12,214,1176,t*80);
+  for(var s=0;s<6;s++)metal(c,70+s*210,232,12,40,2);
+  var gap=120,N=10,X=function(k){return mod(t*80+k*gap,1200)-0};
+  for(var k=0;k<N;k++){var x=X(k);vessel(c,'bottle',x,214,34,76,{fill:cl((x-110)/90),color:C.water,cap:x>455?1:0,label:cl((x-1050)/60),dark:true,t:t});if(x>770)ln(c,x-5,140,x+5,140,C.green,3)}
+  function near(px,r){var v=0;for(var q=0;q<N;q++){var d=Math.abs(X(q)-px);if(d<r)v=Math.max(v,1-d/r)}return v}
+  /* filler */
+  hopper(c,150,26,110,52,C.water,.7,t);metal(c,98,82,104,18,5,true);nozzle(c,150,124,24);if(near(150,18)>0)stream(c,150,126,166,C.water,'liquid',t);
+  /* capper */
+  var pr=near(450,34);metal(c,416,34,68,46,6,true);metal(c,444,80,12,Math.max(4,22+pr*20),2);chuck(c,450,128+pr*16,28,100,t*90);
+  /* induction */
+  metal(c,712,86,76,30,8,true);metal(c,744,14,12,72,2);for(var j=0;j<3;j++){var q=mod(t*1.8+j/3,1);if(near(750,40)>0){c.globalAlpha=1-q;c.beginPath();c.arc(750,116,8+q*24,.15*Math.PI,.85*Math.PI);c.strokeStyle=C.orange;c.lineWidth=2.5;c.stroke();c.globalAlpha=1}}
+  /* labeller */
+  dot(c,1048,86,38,'#DCE3EE');dot(c,1048,86,27,C.navy);for(var r=0;r<3;r++)ln(c,1048,86,1048+Math.cos(t*3+r*2.09)*25,86+Math.sin(t*3+r*2.09)*25,'#8FA9D6',3);metal(c,1042,8,12,42,2);ln(c,1078,108,1074,184,'#DCE3EE',4);
+  [['1  Filling',150],['2  Capping',450],['3  Induction sealing',750],['4  Labeling',1050]].forEach(function(l){txt(c,l[0],l[1],288,'#B7C9E6',18)})},4);
+add('inspect',560,320,function(c,t){bg(c,560,320);floor(c,560,296);var T=2.6,n=Math.floor(t/T),p=mod(t,T)/T,mv=p<.38,m=mv?ease(p/.38):1,sp=140,base=232;
+  belt(c,16,base,528,(n+m)*sp);metal(c,60,250,14,46,2);metal(c,486,250,14,46,2);
+  var bad=function(id){return mod(id,3)===1};
+  for(var k=-1;k<5;k++){var id=n-k,x=70+(k+m)*sp,b=bad(id),push=(b&&k>=2&&!(mv&&k===2))?1:0;if(b&&k===2&&!mv)push=ease(seg(p,.5,.75));if(b&&k>2)continue;if(x>580)continue;
+    var y=base+push*52,xx=x;c.globalAlpha=push>.9?.55:1;vessel(c,'bottle',xx,y,44,90,{fill:.9,color:C.water,t:t});c.save();c.translate(xx,y-90);if(b)c.rotate(.28);closure(c,'screw',0,0,neckW('bottle',44),{});c.restore();c.globalAlpha=1}
+  var cx=210;metal(c,cx-6,-6,12,40,2);rr(c,cx-34,30,68,36,8,C.dark);dot(c,cx,66,11,'#9DBBE6');
+  if(!mv){c.globalAlpha=.28;c.beginPath();c.moveTo(cx,70);c.lineTo(cx-34,150);c.lineTo(cx+34,150);c.closePath();c.fillStyle=C.water;c.fill();c.globalAlpha=1;if(p>.55){bad(n-1)?cross(c,cx+56,58,15):tick(c,cx+56,58,15)}}
+  if(!mv&&bad(n-2)){var e=Math.sin(seg(p,.46,.86)*Math.PI);metal(c,344,96,12,24+e*46,2);rr(c,330,118+e*46,40,12,3,C.orange)}else{metal(c,344,96,12,24,2);rr(c,330,118,40,12,3,'#8795AB')}
+  metal(c,336,60,28,36,5,true);
+  rr(c,400,24,140,92,8,'#fff','#6F7D95',1.4);['presence','alignment','tightness','leakage'].forEach(function(s,i){dot(c,416,40+i*20,5,mod(Math.floor(t*1.4),4)===i?C.orange:'#C3CDDC');txt(c,s,430,41+i*20,C.navy,12,'left')})},2.1);
+
+/* ---------- testing ---------- */
+add('test',560,340,function(c,t){bg(c,560,340,true);floor(c,560,312,true);var T=4.2,p=mod(t,T)/T,mv=p<.26,m=mv?ease(p/.26):1,n=mod(Math.floor(t/T),5),nw=neckW('bottle',42),top=160;
+  metal(c,34,40,150,26,6,true);metal(c,46,66,14,246,3);belt(c,70,250,230,(Math.floor(t/T)+m)*130);metal(c,84,268,10,44,2);metal(c,276,268,10,44,2);
+  for(var k=0;k<3;k++){var x=146+(k-1+m)*130;if(x<96||x>286)continue;vessel(c,'bottle',x,250,42,90,{fill:.9,color:C.water,dark:true,t:t});if(k>1)closure(c,'screw',x,top,nw,{})}
+  var dn=mv?0:Math.min(ease(seg(p,.26,.44)),1-ease(seg(p,.78,.92)));if(!mv){var cy=top-(1-ease(seg(p,.26,.44)))*30;closure(c,'screw',146,cy,nw,{phase:t*70});chuck(c,146,cy-12-(1-dn)*30,nw+10,66,p<.76?t*80:0)}else chuck(c,146,top-54,nw+10,66,0);
+  var nod=Math.sin(t*2)*1.5;rr(c,330,246,16,66,6,'#2F4A7A');rr(c,352,246,16,66,6,'#2F4A7A');rr(c,320,170,58,86,18,'#3D68A8');dot(c,349,146+nod,21,'#E3A877');c.beginPath();c.arc(349,142+nod,23,Math.PI,0);c.fillStyle=C.orange;c.fill();rr(c,322,139+nod,56,6,3,C.orange);
+  ln(c,330,188,306,222,'#3D68A8',13);ln(c,306,222,324,226+nod,'#E3A877',9);rr(c,316,196+nod,40,50,4,'#F4F6F9','#8995AA');for(var q=0;q<4;q++)ln(c,323,208+q*9+nod,348,208+q*9+nod,'#8995AA',2);
+  rr(c,402,40,140,180,6,'#0B1830','#36588F');['Torque range','Leak check','Changeover','Timed run'].forEach(function(s,i){var y=68+i*42,on=n>i||(n===i&&p>.76)||n===4;rr(c,412,y-10,20,20,3,on?C.green:null,on?C.green:'#5C7BB0');if(on){ln(c,416,y,421,y+5,'#fff',2.5);ln(c,421,y+5,429,y-5,'#fff',2.5)}txt(c,s,438,y,'#DDE8F8',12.5,'left')});
+  dot(c,472,262,30,'#F4F6F9');var a=-1.571+(mv?0:seg(p,.26,.76))*6.283;c.beginPath();c.moveTo(472,262);c.arc(472,262,24,-1.571,a);c.fillStyle='rgba(236,95,26,.35)';c.fill();ln(c,472,262,472+Math.cos(a)*22,262+Math.sin(a)*22,C.orange,3);dot(c,472,262,4,C.navy)},3.4);
+
+/* ---------- projects ---------- */
+add('p-usa',440,260,function(c,t){bg(c,440,260);floor(c,440,238);var p=mod(t,4.6)/4.6,fill=seg(p,.06,.4),pick=ease(seg(p,.44,.66)),claw=seg(p,.7,.9);
+  belt(c,20,212,400,0);vessel(c,'perfume',112,212,72,100,{fill:fill,color:C.perf,t:t});if(p<.42){nozzle(c,112,92,40);if(p>.06&&p<.4)stream(c,112,94,208-62*fill,C.perf,'liquid',t)}
+  vessel(c,'perfume',300,212,72,100,{fill:1,color:C.perf,t:t});var px=300,py=112;var sx=190+(px-190)*pick,sy=46+(py-46)*pick-Math.sin(pick*3.14)*18;
+  ln(c,206,26,sx,sy-30,'#44536E',7);dot(c,206,26,10,C.navy);closure(c,'pump',sx,sy,neckW('perfume',72),{color:C.navy,tube:pick<1?30:82,bend:4});
+  if(claw>0&&claw<1){for(var i=0;i<3;i++){var ang=t*10+i*2.09,r=34-Math.sin(claw*3.14)*14;rr(c,px+Math.cos(ang)*r-5,py-14+Math.sin(ang)*7,10,22,3,C.orange)}}},2.4);
+add('p-my',440,260,function(c,t){bg(c,440,260);floor(c,440,238);var T=3,n=Math.floor(t/T),p=mod(t,T)/T,mv=p<.36,m=mv?ease(p/.36):1,w=mv?0:(p-.36)/.64,sp=120,base=210;
+  belt(c,10,base,420,(n+m)*sp);var Z=[['bottle',46,104,'press'],['bottle',46,122,'screw'],['hex',66,138,'screw']];
+  for(var k=-1;k<5;k++){var x=40+(k+m)*sp,z=Z[mod(n-k,3)],top=base-z[2],done=(z[3]==='press'?(k>1||(k===1&&!mv&&w>.5)):(k>2||(k===2&&!mv&&w>.5)));
+    vessel(c,z[0],x,base,z[1],z[2],{fill:1,color:C.honey,kind:'paste',t:t});if(done)closure(c,z[3],x,top,neckW(z[0],z[1]),{color:z[3]==='press'?'#5B7FC4':C.orange})}
+  var d=mv?0:Math.sin(cl(w/.9)*Math.PI);var a=Z[mod(n-1,3)],b=Z[mod(n-2,3)];
+  var py=26+(a[3]==='press'?d*(base-a[2]-52):0);presser(c,160,py,34,-6);var sy=30+(b[3]==='screw'?d*(base-b[2]-58):0);chuck(c,280,sy,neckW(b[0],b[1])+10,-6,d>.5?t*70:0)},1.9);
+add('p-au',440,260,function(c,t){bg(c,440,260);floor(c,440,238);var T=7,p=mod(t,T)/T,n=Math.min(6,Math.floor(p/.13)),q=mod(p,.13)/.13;
+  belt(c,10,152,210,t*60);for(var i=0;i<4;i++){var x=mod(t*60+i*58,232)-20;if(x<200){vessel(c,'alu',x,152,30,i%2?92:78,{});var h=i%2?92:78;rr(c,x-9,152-h-9,18,13,2,x>96?'#E9EEF5':'#C3CDDB','#66748C',1);if(x>96)ln(c,x-9,152-h-3,x+9,152-h-3,'#66748C',1.2)}}
+  metal(c,92,-6,10,24,2);metal(c,72,16,50,16,4,true);wheel(c,78,44,9,t*12);wheel(c,116,44,9,-t*12);
+  for(var k=0;k<6;k++){var col=k%3,row=Math.floor(k/3),tx=288+col*44,ty=row?226:196;if(k<n)vessel(c,'alu',tx,ty,30,78,{cap:1,capColor:'#C3CDDB'});else if(k===n&&n<6){var e=ease(q),px=198+(tx-198)*e,py=152+(ty-152)*e-Math.sin(e*3.14)*86;vessel(c,'alu',px,py,30,78,{cap:1,capColor:'#C3CDDB'});ln(c,px,0,px,py-86,'#55627A',3);rr(c,px-18,py-92,36,10,3,C.orange)}}
+  c.globalAlpha=.92;rr(c,258,184,148,52,3,'#C99B62','#8A6234',2);c.globalAlpha=1;ln(c,258,196,406,196,'#8A6234',1.2)},6.4);
+
+/* ---------- engine ---------- */
+var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var playing=!reduce,items=[],byId={},last=null;
+function fit(it){
+  var cv=it.cv,w=cv.clientWidth;if(!w)return;var d=Math.min(window.devicePixelRatio||1,2);
+  it.w=(it.s.nw&&w<640)?it.s.nw:it.s.w;cv.style.aspectRatio=it.w+' / '+it.s.h;
+  var pw=Math.round(w*d),ph=Math.round(w*d*it.s.h/it.w);
+  if(cv.width!==pw||cv.height!==ph){cv.width=pw;cv.height=ph}
+  it.k=pw/it.w;it.cw=w;it.dirty=true;
+}
+function paint(it){
+  if(!it.k)return;var c=it.ctx;c.setTransform(it.k,0,0,it.k,0,0);c.clearRect(0,0,it.w,it.s.h);c.lineJoin='round';
+  var s=it.list?S[it.list[it.variant]]:it.s;
+  c.save();s.draw(c,it.t,it);c.restore();it.dirty=false;
+}
+var LISTS={walk:['w1','w2','w3','w4','w5','w6','w7']};
+document.querySelectorAll('canvas[data-scene]').forEach(function(cv){
+  var name=cv.dataset.scene,list=LISTS[name],s=S[list?list[0]:name];if(!s)return;cv.style.aspectRatio=s.w+' / '+s.h;
+  var it={cv:cv,ctx:cv.getContext('2d'),s:s,list:list,t:reduce?s.still:0,vis:false,variant:0,own:true};items.push(it);byId[name]=it;fit(it);paint(it);
+});
+if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){items.forEach(function(it){if(it.cv===e.target)it.vis=e.isIntersecting})})},{rootMargin:'80px'});
+  items.forEach(function(it){io.observe(it.cv)});
+}else items.forEach(function(it){it.vis=true});
+var rz;window.addEventListener('resize',function(){clearTimeout(rz);rz=setTimeout(function(){items.forEach(function(it){fit(it);paint(it)})},120)});
+
+/* chaptered players: hero film and selection walkthrough */
+var allBtn=document.getElementById('motion-toggle'),players=[];
+function player(root,it,len,onChange){
+  var P={root:root,it:it,len:len,btn:root.querySelector('.pbtn'),chs:[].slice.call(root.ownerDocument.querySelectorAll('[data-for="'+root.id+'"]')),
+    bar:root.querySelector('.track span'),time:root.querySelector('.time'),n:0};
+  P.n=P.chs.length;
+  function two(v){return(v<10?'0':'')+v}
+  P.progress=function(){var el=it.variant*len+(playing&&it.own?it.t:(it.t===it.s.still?0:it.t)),tot=P.n*len;
+    if(P.bar)P.bar.style.width=(Math.min(el,tot)/tot*100).toFixed(2)+'%';
+    if(P.time){var s=Math.floor(el);P.time.textContent='0:'+two(s%60)+' / 0:'+two(Math.round(tot))}
+    if(onChange&&onChange.tick)onChange.tick(it.variant,Math.min(it.t/len,1))};
+  P.set=function(i,still){it.variant=i;it.t=still?(it.list?S[it.list[i]].still:it.s.still):0;P.chs.forEach(function(b,j){b.setAttribute('aria-pressed',j===i)});it.dirty=true;if(onChange&&onChange.set)onChange.set(i);P.progress()};
+  P.sync=function(){var on=playing&&it.own;P.btn.dataset.state=on?'playing':'paused';P.btn.setAttribute('aria-label',on?'Pause this animation':'Play this animation');root.classList.toggle('paused',!on)};
+  P.chs.forEach(function(b,i){b.addEventListener('click',function(){P.set(i,!(playing&&it.own));paint(it)})});
+  P.btn.addEventListener('click',function(){if(!playing){playing=true;items.forEach(function(x){x.own=true})}else it.own=!it.own;if(it.own)it.dirty=true;syncAll()});
+  players.push(P);it.player=P;P.chs.forEach(function(b,j){b.setAttribute('aria-pressed',j===0)});P.progress();return P;
+}
+if(byId.hero)player(document.getElementById('hero-player'),byId.hero,9.6);
+if(byId.walk){var bars=[].slice.call(document.querySelectorAll('.wstep i'));
+  player(document.getElementById('walk-player'),byId.walk,6,{set:function(){bars.forEach(function(b){b.style.transform='scaleX(0)'})},tick:function(i,f){if(bars[i])bars[i].style.transform='scaleX('+(playing&&byId.walk.own?f:1)+')'}})}
+function syncAll(){allBtn.textContent=playing?'Pause animations':'Play animations';allBtn.setAttribute('aria-pressed',!playing);document.body.classList.toggle('still',!playing);players.forEach(function(P){P.sync()})}
+allBtn.addEventListener('click',function(){playing=!playing;if(playing)items.forEach(function(x){x.own=true});syncAll()});
+syncAll();
+
+/* torque gauge follows the table rows */
+var rows=[].slice.call(document.querySelectorAll('.tq tbody tr')),gauge=byId.gauge,gi=0,gt=0,gHold=0;
+function setRow(i){gi=i;rows.forEach(function(r,j){r.classList.toggle('on',i===j)});if(gauge){gauge.variant=i;if(!playing){gauge.shown=null;gauge.sw=null}gauge.dirty=true}}
+rows.forEach(function(r,i){['mouseenter','click','focus'].forEach(function(n){r.addEventListener(n,function(){gHold=6;setRow(i);if(!playing&&gauge)paint(gauge)})})});
+if(rows.length)setRow(0);
+
+/* procedure and process steps light up in order */
+var runs=[].slice.call(document.querySelectorAll('[data-run]')).map(function(l){return{els:[].slice.call(l.children),i:-1,t:9}});
+
+/* speed range bars grow when seen */
+var tbl=document.querySelector('.speed');
+if(tbl&&'IntersectionObserver' in window){var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('seen');so.unobserve(e.target)}})},{rootMargin:'0px 0px -60px'});tbl.querySelectorAll('tbody tr').forEach(function(r){so.observe(r)})}
+else if(tbl)tbl.querySelectorAll('tbody tr').forEach(function(r){r.classList.add('seen')});
+
+/* on narrow screens the camera pans along the wide films until the visitor takes over */
+var films=[].slice.call(document.querySelectorAll('.film')).map(function(f){var o={f:f,held:false,pan:0};['pointerdown','touchstart','wheel','keydown'].forEach(function(n){f.addEventListener(n,function(){o.held=true},{passive:true})});return o});
+function frame(ts){
+  var dt=last==null?0:Math.min((ts-last)/1000,.05);last=ts;
+  items.forEach(function(it){
+    var run=playing&&it.own&&it.vis;
+    if(run){it.t+=dt;var P=it.player;
+      if(P){if(it.t>=P.len){P.set((it.variant+1)%P.n)}else P.progress()}
+      paint(it);
+    }else if(it.dirty&&it.vis)paint(it);
+  });
+  if(playing){
+    if(gauge&&gauge.vis){gHold-=dt;gt+=dt;if(gHold<=0&&gt>=2.4){gt=0;setRow((gi+1)%rows.length)}}
+    runs.forEach(function(r){r.t+=dt;if(r.t>=2.6){r.t=0;r.i=(r.i+1)%r.els.length;r.els.forEach(function(s,i){s.classList.toggle('on',i===r.i)})}});
+    films.forEach(function(o){var f=o.f,room=f.scrollWidth-f.clientWidth;if(!o.held&&room>0){var b=f.getBoundingClientRect();if(b.top<innerHeight&&b.bottom>0){o.pan+=dt;f.scrollLeft=room*(.5-.5*Math.cos(o.pan*Math.PI/7))}}});
+  }
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){items.forEach(paint)});
+
+/* header menu and year */
+var mn=document.querySelector('nav.main'),mc=document.querySelector('.nav-cta').cloneNode(true);mc.className='btn btn-p m-cta';mn.appendChild(mc);
+var hd=document.querySelector('header'),bg_=document.querySelector('.burger');
+bg_.setAttribute('aria-expanded','false');
+bg_.addEventListener('click',function(){var o=hd.classList.toggle('open');bg_.setAttribute('aria-expanded',o);bg_.setAttribute('aria-label',o?'Close menu':'Open menu')});
+document.getElementById('yr').textContent=new Date().getFullYear();
+window.__scenes={S:S,items:items,paint:paint};
+})();
+</script>
+</body>
+</html>
